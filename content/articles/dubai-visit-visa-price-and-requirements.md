@@ -2,7 +2,7 @@
 title: "Dubai Visit Visa Price and Requirements — Complete Guide"
 category: "World News"
 date: 2026-11-28
-image: "https://images.pexels.com/photos/33687833/pexels-photo-33687833.jpeg?auto=compress&cs=tinysrgb&w=1200"
+image: "/uploads/dubai-visit-visa-price-and-requirements.svg"
 description: "Understand Dubai visit visa price, the main requirements for Pakistani travellers, the documents usually asked for and how to apply safely."
 seo_title: "Dubai Visit Visa Price and Requirements – Complete Guide"
 seo_description: "Dubai visit visa price and requirements for Pakistanis: visa types, fee factors, documents, bank statement, hotel booking, return ticket and how to apply."

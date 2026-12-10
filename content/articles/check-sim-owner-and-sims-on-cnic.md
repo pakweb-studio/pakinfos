@@ -2,7 +2,7 @@
 title: "How to Check SIM Owner Name and How Many SIMs Are on Your CNIC"
 category: "How-To Guides"
 date: 2026-12-05
-image: "https://images.pexels.com/photos/63690/pexels-photo-63690.jpeg?auto=compress&cs=tinysrgb&w=1200"
+image: "/uploads/check-sim-owner-and-sims-on-cnic.svg"
 description: "Find out how many SIMs are registered on your CNIC using the official PTA SMS service, what you can and cannot check about a SIM owner, and how to block SIMs you do not use."
 seo_title: "How to Check SIMs on Your CNIC and SIM Owner Name"
 seo_description: "Check how many SIMs are registered on your CNIC by SMS to 668, learn the truth about checking a SIM owner name, and how to close unknown SIMs."

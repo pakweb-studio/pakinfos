@@ -2,7 +2,7 @@
 title: "PM Laptop Scheme Apply Online — Eligibility and Registration Guide"
 category: "Government Schemes"
 date: 2026-12-07
-image: "https://images.pexels.com/photos/6958514/pexels-photo-6958514.jpeg?auto=compress&cs=tinysrgb&w=1200"
+image: "/uploads/pm-laptop-scheme-apply-online.svg"
 description: "How to apply for the PM Laptop Scheme online: who is eligible, documents you need, step-by-step registration and how to avoid fake websites."
 seo_title: "PM Laptop Scheme Apply Online – Eligibility & Registration"
 seo_description: "PM Laptop Scheme apply online: eligibility for university students, documents, registration steps, merit list information and safety tips."

@@ -2,7 +2,7 @@
 title: "Matric Date Sheet — When Do Board Exams Start?"
 category: "Education & Results"
 date: 2026-12-02
-image: "https://images.pexels.com/photos/6170652/pexels-photo-6170652.jpeg?auto=compress&cs=tinysrgb&w=1200"
+image: "/uploads/matric-date-sheet.svg"
 description: "Find out when matric board exams usually start in Pakistan, how and where to see your official date sheet, and how to prepare for admission, roll number slips and exam day."
 seo_title: "Matric Date Sheet – When Do Board Exams Start?"
 seo_description: "When do matric (SSC) board exams start? Learn the usual exam months, how to check your board's official date sheet, roll number slips and exam day tips."

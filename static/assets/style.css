@@ -135,3 +135,31 @@ tr:nth-child(even) td{background:var(--grey)}
  .search{max-width:none}
 }
 @media print{.site-header,.site-footer,.share,.sidebar,.related{display:none}}
+
+/* professional theme upgrade */
+body{background:#f6f8fc}
+.site-header{position:sticky;top:0;z-index:60;box-shadow:0 4px 18px rgba(11,42,91,.14)}
+.site-header .top{border-bottom:0}
+.brand-text strong{font-size:1.65rem;font-weight:900;color:var(--blue)}
+.main-nav{background:linear-gradient(90deg,#081f45,#0b2a5b 45%,#1457c5)}
+.main-nav a{font-weight:700;padding:13px 15px}
+.main-nav a:hover,.main-nav a[aria-current]{background:rgba(255,255,255,.16)}
+.hero{background:radial-gradient(900px 420px at 85% -10%,rgba(64,156,255,.55),transparent 60%),radial-gradient(700px 380px at 8% 110%,rgba(0,200,140,.35),transparent 60%),linear-gradient(135deg,#071a3a,#0b2a5b 55%,#1457c5);padding:58px 0 52px}
+.hero h1{font-size:2.9rem;font-weight:900}
+.hero .tagline{color:#ffd400;font-size:1.35rem}
+.section-title{font-size:1.65rem;font-weight:900;border-left:6px solid #ffd400;padding-left:14px;text-transform:uppercase;letter-spacing:.3px}
+.card{border:0;border-radius:16px;box-shadow:0 3px 14px rgba(11,42,91,.10);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(11,42,91,.18)}
+.card-img{aspect-ratio:1200/630;overflow:hidden}
+.card-img img{transition:transform .35s}
+.card:hover .card-img img{transform:scale(1.04)}
+.card h3{font-size:1.16rem;font-weight:800}
+.tag{background:#0b2a5b;color:#ffd400;border-radius:999px;padding:4px 11px}
+.cat-card{border:0;border-top:5px solid #ffd400;border-radius:16px;box-shadow:0 3px 14px rgba(11,42,91,.10)}
+.cat-card:hover{transform:translateY(-3px)}
+.band{background:#eef3fb}
+.page-head{background:linear-gradient(135deg,#0b2a5b,#1457c5);border-bottom:0;color:#fff}
+.page-head h1{color:#fff}.page-head p{color:#dbe7ff}.crumbs,.crumbs a{color:#b9c8e6}
+.article{background:#fff;border-radius:16px;box-shadow:0 3px 14px rgba(11,42,91,.08);padding:26px}
+.hero-img img{border-radius:16px;box-shadow:0 10px 26px rgba(11,42,91,.20)}
+@media(max-width:640px){.hero h1{font-size:2.15rem}.article{padding:18px}.grid{grid-template-columns:1fr}}

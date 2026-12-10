@@ -2,7 +2,7 @@
 title: "Fully Funded Scholarships for Pakistani Students — How to Apply"
 category: "Study Abroad & Scholarships"
 date: 2026-11-29
-image: "https://images.pexels.com/photos/17099652/pexels-photo-17099652.jpeg?auto=compress&cs=tinysrgb&w=1200"
+image: "/uploads/fully-funded-scholarships-for-pakistani-students.svg"
 description: "Popular fully funded scholarships that Pakistani students can apply for, what 'fully funded' means, documents required and a step-by-step application plan."
 seo_title: "Fully Funded Scholarships for Pakistani Students – How to Apply"
 seo_description: "Fully funded scholarships for Pakistani students: Chevening, Fulbright, DAAD, Turkiye Burslari, CSC, Stipendium Hungaricum, MEXT, Australia Awards and more."

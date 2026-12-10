@@ -2,7 +2,7 @@
 title: "How to Check If a Website Is Safe or Fake — 10 Easy Steps"
 category: "Technology"
 date: 2026-11-27
-image: "https://images.pexels.com/photos/3002282/pexels-photo-3002282.jpeg?auto=compress&cs=tinysrgb&w=1200"
+image: "/uploads/how-to-check-if-a-website-is-safe.svg"
 description: "Learn how to check if a website is safe or fake with 10 simple steps: web address, padlock, spelling, payment methods, reviews and more."
 seo_title: "How to Check If a Website Is Safe or Fake – 10 Easy Steps"
 seo_description: "How to check if a website is safe: look at the web address, HTTPS, contact details, payment methods and more. 10 easy steps to spot fake websites."
