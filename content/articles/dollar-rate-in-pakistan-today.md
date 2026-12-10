@@ -8,11 +8,11 @@ seo_title: "Dollar Rate in Pakistan Today – USD to PKR"
 seo_description: "Dollar rate in Pakistan today: interbank about Rs 276.4, open market buying about Rs 277 and selling about Rs 279.7 per USD."
 most_searched: true
 ---
-The **dollar rate in Pakistan today, Thursday 10 December 2026, is about Rs 276.4 per US dollar** in the interbank market. In the open market, dealers are buying dollars at about **Rs 277.0** and selling at about **Rs 279.7**.
+The **dollar rate in Pakistan today is about Rs 276.4 per US dollar** in the interbank market. In the open market, dealers are buying dollars at about **Rs 277.0** and selling at about **Rs 279.7**.
 
 There are always two dollar rates in Pakistan, and they are not the same. This page explains both rates, why they differ, and how to get a fair rate when you exchange money.
 
-## Dollar Rate Today (10 December 2026)
+## Dollar Rate Today
 
 | Market | 1 USD Rate |
 | --- | --- |
@@ -47,7 +47,7 @@ The **open market rate** is the rate at currency exchange shops. It is normally 
 
 ### What is 1 dollar in Pakistani rupees today?
 
-On 10 December 2026, 1 US dollar is about Rs 276.4 in the interbank market and about Rs 279.7 when buying from the open market.
+Today, 1 US dollar is about Rs 276.4 in the interbank market and about Rs 279.7 when buying from the open market.
 
 ### Why is the Google dollar rate lower than the shop rate?
 
@@ -63,4 +63,4 @@ The interbank market is closed on weekends, so the official rate stays at Friday
 
 ## Summary
 
-The dollar rate in Pakistan today, 10 December 2026, is about Rs 276.4 in the interbank market, with open market buying near Rs 277.0 and selling near Rs 279.7. Always confirm the live rate at a licensed exchange company before exchanging money.
+The dollar rate in Pakistan today is about Rs 276.4 in the interbank market, with open market buying near Rs 277.0 and selling near Rs 279.7. Always confirm the live rate at a licensed exchange company before exchanging money.
