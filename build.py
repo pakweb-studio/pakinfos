@@ -489,10 +489,10 @@ class Site:
             '<article class="card"><a class="card-img" href="%s" tabindex="-1" aria-hidden="true">'
             '<img src="%s" alt="" width="600" height="315"%s decoding="async"></a>'
             '<div class="card-body"><a class="tag" href="/category/%s/">%s</a>'
-            '<h3><a href="%s">%s</a></h3><p class="meta"><time datetime="%s">%s</time> &middot; %d min read</p>'
+            '<h3><a href="%s">%s</a></h3><p class="meta">%d min read</p>'
             '<p class="excerpt">%s</p></div></article>'
         ) % (a["url"], esc(a["image"]), ' loading="lazy"' if lazy else "", a["cat"]["slug"], esc(a["cat"]["name"]),
-             a["url"], esc(a["title"]), a["date"].isoformat(), fmt_date(a["date"]), a["minutes"], esc(a["description"]))
+             a["url"], esc(a["title"]), a["minutes"], esc(a["description"]))
 
     def grid(self, arts):
         return '<div class="grid">%s</div>' % "".join(self.card(a, lazy=(i > 2)) for i, a in enumerate(arts))
@@ -573,14 +573,14 @@ class Site:
             '<div class="wrap article-layout"><article class="article">'
             '<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/category/%s/">%s</a></nav>'
             '<a class="tag" href="/category/%s/">%s</a><h1>%s</h1>'
-            '<p class="meta"><time datetime="%s">%s</time> &middot; %d min read</p>%s'
+            '<p class="meta">%d min read</p>%s'
             '<figure class="hero-img"><img src="%s" alt="%s" width="1200" height="630" fetchpriority="high"></figure>'
             '%s<div class="article-body">%s</div>%s'
             '<section class="related"><h2>Related Articles</h2>%s</section></article>'
             '<aside class="sidebar"><div class="side-box"><h2>Most Searched</h2><ul>%s</ul></div>'
             '<div class="side-box"><h2>Categories</h2><ul>%s</ul></div></aside></div>'
         ) % (c["slug"], esc(c["name"]), c["slug"], esc(c["name"]), esc(a["title"]),
-             a["date"].isoformat(), fmt_date(a["date"]), a["minutes"], self.share(a),
+             a["minutes"], self.share(a),
              esc(a["image"]), esc(a["title"]), toc, a["html"], self.share(a), self.grid(related), side, catlinks)
         url = self.abs(a["url"])
         img = self.abs(a["image"])
@@ -673,7 +673,7 @@ class Site:
         self.write("404.html", self.not_found())
 
         index = [dict(t=a["title"], u=a["url"], c=a["cat"]["name"], d=a["description"], i=a["image"],
-                      dt=fmt_date(a["date"]), m=a["minutes"]) for a in self.articles]
+                      m=a["minutes"]) for a in self.articles]
         self.write("search-index.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")))
 
         sm = ['<?xml version="1.0" encoding="UTF-8"?>',

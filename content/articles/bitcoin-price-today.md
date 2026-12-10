@@ -3,9 +3,9 @@ title: "Bitcoin Price Today — BTC Rate in USD and Pakistani Rupees"
 category: "Rates & Prices"
 date: 2026-12-10
 image: "/uploads/bitcoin-price-today.svg"
-description: "Bitcoin price today, 10 December 2026: 1 BTC is about $47,883, which is roughly Rs 13.24 million. See how the BTC rate is checked and why it moves."
+description: "Bitcoin price today: 1 BTC is about $47,883, which is roughly Rs 13.24 million. See how the BTC rate is checked and why it moves."
 seo_title: "Bitcoin Price Today – BTC to USD and PKR Rate"
-seo_description: "Bitcoin price today, 10 December 2026: 1 BTC is about $47,883 (about Rs 13.24 million). Learn how to check the live BTC rate safely."
+seo_description: "Bitcoin price today: 1 BTC is about $47,883 (about Rs 13.24 million). Learn how to check the live BTC rate safely."
 most_searched: true
 ---
 The **Bitcoin price today, 10 December 2026, is about $47,883 for 1 BTC**. At today's dollar rate of about Rs 276.4, one Bitcoin is worth roughly **Rs 13.24 million (about Rs 1.32 crore)** in Pakistani rupees.

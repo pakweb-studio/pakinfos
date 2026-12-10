@@ -65,7 +65,7 @@
       out.innerHTML = res.map(function (a) {
         return '<article class="card"><a class="card-img" href="' + esc(a.u) + '" tabindex="-1" aria-hidden="true"><img src="' + esc(a.i) +
           '" alt="" width="600" height="315" loading="lazy"></a><div class="card-body"><span class="tag">' + esc(a.c) +
-          '</span><h3><a href="' + esc(a.u) + '">' + esc(a.t) + '</a></h3><p class="meta">' + esc(a.dt) + " &middot; " + a.m +
+          '</span><h3><a href="' + esc(a.u) + '">' + esc(a.t) + '</a></h3><p class="meta">' + a.m +
           ' min read</p><p class="excerpt">' + esc(a.d) + "</p></div></article>";
       }).join("");
     });
