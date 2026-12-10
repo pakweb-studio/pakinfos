@@ -2,7 +2,7 @@
 title: "BISP 8171 Check Online — How to Check Your Payment by CNIC"
 category: "Government Schemes"
 date: 2026-12-09
-image: "/uploads/bisp-8171-check-online.svg"
+image: "https://images.pexels.com/photos/35745645/pexels-photo-35745645/free-photo-of-young-woman-using-smartphone-in-rural-setting.png?auto=compress&cs=tinysrgb&w=1200"
 description: "Learn how to do a BISP 8171 check online with your CNIC, by SMS or on the web portal, and what to do if your payment status shows a problem."
 seo_title: "BISP 8171 Check Online by CNIC – Payment Status Guide"
 seo_description: "BISP 8171 check online: see your Benazir Kafaalat eligibility and payment status by CNIC using the 8171 web portal or SMS. Simple steps and safety tips."

@@ -2,7 +2,7 @@
 title: "How to Check CNIC Information Online — NADRA Verification Guide"
 category: "How-To Guides"
 date: 2026-12-04
-image: "/uploads/check-cnic-information-online.svg"
+image: "https://images.pexels.com/photos/7010140/pexels-photo-7010140.jpeg?auto=compress&cs=tinysrgb&w=1200"
 description: "Learn what CNIC information you can check online, how to track a NADRA application, how to verify your own CNIC details and how to avoid fake CNIC check websites."
 seo_title: "How to Check CNIC Information Online – NADRA Guide"
 seo_description: "Check CNIC information online the safe way: track your NADRA application, verify your own details, understand the 13 digits of a CNIC and avoid fake sites."

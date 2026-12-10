@@ -2,7 +2,7 @@
 title: "5G Supported Phones List — Which Mobiles Support 5G?"
 category: "Mobile Prices"
 date: 2026-12-01
-image: "/uploads/5g-supported-phones-list.svg"
+image: "https://images.pexels.com/photos/141362/pexels-photo-141362.jpeg?auto=compress&cs=tinysrgb&w=1200"
 description: "A simple 5G supported phones list for Pakistan: popular phone families that support 5G, how to check your own phone and what to confirm before you buy."
 seo_title: "5G Supported Phones List – Which Mobiles Support 5G?"
 seo_description: "5G supported phones list: which mobile brands and models support 5G, how to check if your phone has 5G, bands, PTA approval and price levels in Pakistan."

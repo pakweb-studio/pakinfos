@@ -2,7 +2,7 @@
 title: "How to Check Your Electricity Bill Online by Reference Number"
 category: "How-To Guides"
 date: 2026-12-06
-image: "/uploads/check-electricity-bill-online.svg"
+image: "https://images.pexels.com/photos/2112645/pexels-photo-2112645.jpeg?auto=compress&cs=tinysrgb&w=1200"
 description: "Check your electricity bill online by reference number in a few minutes. Includes WAPDA company websites, the PITC bill portal, K-Electric and how to read your bill."
 seo_title: "How to Check Electricity Bill Online by Reference Number"
 seo_description: "How to check your electricity bill online by reference number for LESCO, MEPCO, FESCO, IESCO, GEPCO, PESCO, HESCO, K-Electric and more. Easy steps."

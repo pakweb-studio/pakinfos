@@ -2,7 +2,7 @@
 title: "Bitcoin Price Today — BTC Rate in USD and Pakistani Rupees"
 category: "Rates & Prices"
 date: 2026-12-10
-image: "/uploads/bitcoin-price-today.svg"
+image: "https://images.pexels.com/photos/14856614/pexels-photo-14856614.jpeg?auto=compress&cs=tinysrgb&w=1200"
 description: "Bitcoin price today: 1 BTC is about $47,883, which is roughly Rs 13.24 million. See how the BTC rate is checked and why it moves."
 seo_title: "Bitcoin Price Today – BTC to USD and PKR Rate"
 seo_description: "Bitcoin price today: 1 BTC is about $47,883 (about Rs 13.24 million). Learn how to check the live BTC rate safely."

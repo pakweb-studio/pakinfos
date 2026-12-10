@@ -2,7 +2,7 @@
 title: "9th Class Result — How to Check by Roll Number (All Boards)"
 category: "Education & Results"
 date: 2026-12-03
-image: "/uploads/9th-class-result-check-by-roll-number.svg"
+image: "https://images.pexels.com/photos/6684212/pexels-photo-6684212.jpeg?auto=compress&cs=tinysrgb&w=1200"
 description: "How to check your 9th class result by roll number on the website of your education board, with tips for all major boards in Pakistan and what to do after the result."
 seo_title: "9th Class Result – Check by Roll Number (All Boards)"
 seo_description: "Check your 9th class result by roll number for all boards of Pakistan. Step-by-step guide, grading system, rechecking and what to do if the result does not open."

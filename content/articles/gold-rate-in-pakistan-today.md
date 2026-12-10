@@ -2,7 +2,7 @@
 title: "Gold Rate in Pakistan Today — 24K Price Per Tola"
 category: "Rates & Prices"
 date: 2026-12-10
-image: "/uploads/gold-rate-in-pakistan-today.svg"
+image: "https://images.pexels.com/photos/390346/pexels-photo-390346.jpeg?auto=compress&cs=tinysrgb&w=1200"
 description: "Gold rate in Pakistan today: 24-karat gold is Rs 400,636 per tola. See 22K, 21K and 18K rates and how the daily rate is decided."
 seo_title: "Gold Rate in Pakistan Today – 24K Per Tola Price"
 seo_description: "Gold rate in Pakistan today: 24K gold Rs 400,636 per tola and Rs 343,480 per 10 grams. Check 22K, 21K, 18K rates and buying tips."

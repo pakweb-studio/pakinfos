@@ -2,7 +2,7 @@
 title: "Dollar Rate in Pakistan Today — USD to PKR Rate"
 category: "Rates & Prices"
 date: 2026-12-10
-image: "/uploads/dollar-rate-in-pakistan-today.svg"
+image: "https://images.pexels.com/photos/16809843/pexels-photo-16809843.jpeg?auto=compress&cs=tinysrgb&w=1200"
 description: "Dollar rate in Pakistan today: 1 USD is about Rs 276.4 in the interbank market. See open market buying and selling rates."
 seo_title: "Dollar Rate in Pakistan Today – USD to PKR"
 seo_description: "Dollar rate in Pakistan today: interbank about Rs 276.4, open market buying about Rs 277 and selling about Rs 279.7 per USD."

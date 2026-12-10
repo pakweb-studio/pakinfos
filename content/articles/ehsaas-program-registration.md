@@ -2,7 +2,7 @@
 title: "Ehsaas Program Registration — Complete Guide to Apply"
 category: "Government Schemes"
 date: 2026-12-08
-image: "/uploads/ehsaas-program-registration.svg"
+image: "https://images.pexels.com/photos/7156168/pexels-photo-7156168.jpeg?auto=compress&cs=tinysrgb&w=1200"
 description: "A complete guide to Ehsaas Program registration: what the program is, who can apply, documents needed and step-by-step ways to register safely."
 seo_title: "Ehsaas Program Registration – Complete Guide to Apply"
 seo_description: "Ehsaas Program registration explained: eligibility, documents, how to register through BISP and how to check your status without paying agents."

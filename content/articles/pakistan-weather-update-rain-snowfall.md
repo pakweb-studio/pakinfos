@@ -2,7 +2,7 @@
 title: "Pakistan Weather Update — Rain and Snowfall Expected, Cold to Intensify"
 category: "Latest News"
 date: 2026-12-10
-image: "/uploads/pakistan-weather-update-rain-snowfall.svg"
+image: "https://images.pexels.com/photos/34952969/pexels-photo-34952969.jpeg?auto=compress&cs=tinysrgb&w=1200"
 description: "Pakistan weather update: rain in Punjab and other areas, snowfall in hilly regions, and colder nights ahead. Travel safety tips."
 seo_title: "Pakistan Weather Update – Rain, Snowfall and Cold"
 seo_description: "Pakistan weather update: rain, snowfall in Murree and hilly areas, cold nights and travel safety advice in easy words."
