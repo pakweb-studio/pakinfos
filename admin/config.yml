@@ -1,0 +1,77 @@
+# Pak Infos admin panel (Decap CMS). Opens at /admin
+# ONE-TIME SETUP: change the two lines marked  <-- CHANGE  (see SETUP-GUIDE.md)
+
+backend:
+  name: github
+  repo: pakweb-studio/pakinfos
+  branch: main
+  base_url: https://pakinfos.pages.dev       # <-- CHANGE later to https://pakinfos.pk when your domain is connected
+  auth_endpoint: api/auth
+
+publish_mode: simple
+media_folder: "content/uploads"
+public_folder: "/uploads"
+locale: "en"
+site_url: https://pakinfos.pages.dev
+display_url: https://pakinfos.pages.dev
+show_preview_links: true
+
+collections:
+  - name: "articles"
+    label: "Articles"
+    label_singular: "Article"
+    folder: "content/articles"
+    create: true
+    extension: "md"
+    format: "frontmatter"
+    slug: "{{slug}}"
+    summary: "{{title}} ({{category}})"
+    sortable_fields: ["date", "title", "category"]
+    fields:
+      - { label: "Title (must contain the exact phrase people search on Google)", name: "title", widget: "string" }
+      - label: "Category"
+        name: "category"
+        widget: "select"
+        options:
+          - "Government Schemes"
+          - "How-To Guides"
+          - "Education & Results"
+          - "Mobile Prices"
+          - "Jobs"
+          - "Technology"
+          - "World News"
+          - "Study Abroad & Scholarships"
+          - "Latest News"
+          - "Rates & Prices"
+      - { label: "Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { label: "Cover image", name: "image", widget: "image", required: false, hint: "Wide image, about 1200 x 630 pixels. Keep the file small (under 200 KB)." }
+      - { label: "Short description (shown on article cards, 1-2 sentences)", name: "description", widget: "string" }
+      - { label: "SEO title (optional, up to about 60 characters)", name: "seo_title", widget: "string", required: false }
+      - { label: "SEO meta description (up to about 155 characters)", name: "seo_description", widget: "string", required: false }
+      - { label: "Most Searched (show on home page Most Searched section)", name: "most_searched", widget: "boolean", default: false }
+      - { label: "Article body", name: "body", widget: "markdown", hint: "Start with the direct answer. Use ## for headings, numbered lists for steps, and finish with '## Frequently Asked Questions' (each question as ### heading) and '## Summary'." }
+
+  - name: "settings"
+    label: "Settings"
+    files:
+      - label: "Site Settings and Home Page Texts"
+        name: "site"
+        file: "content/settings/site.json"
+        format: "json"
+        fields:
+          - { label: "Site name", name: "site_name", widget: "string" }
+          - { label: "Tagline", name: "tagline", widget: "string" }
+          - { label: "Site address (used in sitemap and Google tags)", name: "site_url", widget: "string", hint: "Example: https://pakinfos.pages.dev  (change to https://pakinfos.pk after connecting your domain, no slash at the end)" }
+          - { label: "Contact email (leave empty to show nothing)", name: "contact_email", widget: "string", required: false }
+          - { label: "Google AdSense publisher ID (leave empty until AdSense approves you, example: pub-1234567890123456)", name: "adsense_publisher_id", widget: "string", required: false }
+          - { label: "Home page: line under the tagline", name: "hero_line", widget: "string" }
+          - { label: "Home page: Latest Articles heading", name: "latest_heading", widget: "string" }
+          - { label: "Home page: Most Searched heading", name: "most_searched_heading", widget: "string" }
+          - { label: "Home page: Categories heading", name: "categories_heading", widget: "string" }
+          - { label: "Home page: Why strip heading", name: "why_heading", widget: "string" }
+          - label: "Home page: Why strip items"
+            name: "why_items"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Text", name: "text", widget: "string" }

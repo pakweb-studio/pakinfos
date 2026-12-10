@@ -1,0 +1,30 @@
+{
+  "site_name": "Pak Infos",
+  "tagline": "Every Information, In Easy Words",
+  "site_url": "https://pakinfos.pages.dev",
+  "contact_email": "",
+  "adsense_publisher_id": "",
+  "hero_line": "The most-searched topics from Pakistan and around the world \u2014 explained in easy words.",
+  "latest_heading": "Latest Articles",
+  "most_searched_heading": "Most Searched",
+  "categories_heading": "Browse by Category",
+  "why_heading": "Why Pak Infos?",
+  "why_items": [
+    {
+      "title": "Original Articles",
+      "text": "Every article is written from scratch for Pak Infos. We never copy from other websites."
+    },
+    {
+      "title": "Easy Language",
+      "text": "Simple English, short paragraphs and clear steps, so anyone can understand and follow."
+    },
+    {
+      "title": "Updated Information",
+      "text": "We check official sources and update our guides when rules, dates or steps change."
+    },
+    {
+      "title": "Free Forever",
+      "text": "Reading Pak Infos is free. No sign-up, no login and no payment is ever needed."
+    }
+  ]
+}
