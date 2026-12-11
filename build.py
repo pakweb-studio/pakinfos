@@ -497,7 +497,7 @@ class Site:
             '<div class="card-body"><a class="tag" href="/category/%s/">%s</a>'
             '<h3><a href="%s">%s</a></h3><p class="meta">%d min read</p>'
             '<p class="excerpt">%s</p></div></article>'
-        ) % (a["url"], esc(a["image"]+"?v=2"), ' loading="lazy"' if lazy else "", a["cat"]["slug"], esc(a["cat"]["name"]),
+        ) % (a["url"], esc(a["image"]+"?v=3"), ' loading="lazy"' if lazy else "", a["cat"]["slug"], esc(a["cat"]["name"]),
              a["url"], esc(a["title"]), a["minutes"], esc(a["description"]))
 
     def tags(self, a):
@@ -594,7 +594,7 @@ class Site:
             '<div class="side-box"><h2>Categories</h2><ul>%s</ul></div></aside></div>'
         ) % (c["slug"], esc(c["name"]), c["slug"], esc(c["name"]), esc(a["title"]),
              a["minutes"], self.share(a),
-             esc(a["image"]+"?v=2"), esc(a["title"]), toc, a["html"], self.tags(a), self.share(a), self.grid(related), side, catlinks)
+             esc(a["image"]+"?v=3"), esc(a["title"]), toc, a["html"], self.tags(a), self.share(a), self.grid(related), side, catlinks)
         url = self.abs(a["url"])
         img = self.abs(a["image"])
         schema = [
