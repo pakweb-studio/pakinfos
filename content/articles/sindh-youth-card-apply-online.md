@@ -6,6 +6,7 @@ image: "/uploads/sindh-youth-card-apply-online.svg"
 description: "Learn how to apply online for the Sindh Youth Card: registration steps, eligibility, documents and benefits like scholarships, jobs, skills training and discounts."
 seo_title: "Sindh Youth Card Apply Online – Registration and Benefits"
 seo_description: "Sindh Youth Card apply online guide: eligibility, documents, registration steps and benefits including scholarships, internships, skills training and transport."
+keywords: "sindh youth card, youth card apply online, sindh government youth card, youth card registration, benazir youth card, sindh youth card eligibility, youth card benefits"
 most_searched: true
 ---
 The **Sindh Youth Card** is a Sindh government initiative that connects young people of the province with scholarships, jobs and internships, skills training, discounts and transport benefits through one card and digital account. Eligible youth can register online and then use the card or its mobile app to access the services announced for cardholders.

@@ -6,6 +6,7 @@ image: "/uploads/how-to-check-property-on-someones-name-in-punjab.svg"
 description: "Learn how to check property on someone's name in Punjab through the Punjab Land Records Authority (PLRA), with CNIC verification, fard check steps and safety tips."
 seo_title: "How to Check Property on Someone's Name in Punjab – PLRA Guide"
 seo_description: "Check property on someone's name in Punjab online through PLRA: fard and land record search, CNIC verification, step-by-step process and fraud safety tips."
+keywords: "property check online punjab, fard check online, plra property search, land record punjab online, property on cnic check, fard online punjab, arazi record center, property verification punjab"
 most_searched: true
 ---
 You can **check property on someone's name in Punjab** through the Punjab Land Records Authority (PLRA), which keeps the computerised land records of the province. If you know the owner's CNIC number, or details of the land such as the district, tehsil and mauza (village or area), you can search the record online and see who owns the property before you buy, sell or invest.

@@ -6,6 +6,7 @@ image: "/uploads/game-awards-winners-and-biggest-announcements.svg"
 description: "Game Awards latest results: Grand Theft Auto 6 won Game of the Year and dominated the night. See the main winners and the biggest new game announcements in easy words."
 seo_title: "Game Awards Winners – GTA 6 Wins Game of the Year"
 seo_description: "The Game Awards winners list: GTA 6 won Game of the Year, Zelda won Best Art Direction, Big Walk and Pokemon Pokopia also won. Biggest announcements explained."
+keywords: "game awards winners, the game awards, game of the year winner, gta 6 game awards, game awards announcements, best game award, gaming news today, new games announced"
 most_searched: true
 ---
 **Grand Theft Auto 6 (GTA 6) has won Game of the Year at The Game Awards**, the biggest night of the gaming world, held in Los Angeles. Rockstar Games' open-world blockbuster dominated the ceremony, winning award after award, including Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design, Best Action-Adventure Game, Best Performance and the fan-voted Players' Voice award.

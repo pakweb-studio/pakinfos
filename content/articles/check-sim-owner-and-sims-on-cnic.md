@@ -6,6 +6,7 @@ image: "/uploads/check-sim-owner-and-sims-on-cnic.svg"
 description: "Find out how many SIMs are registered on your CNIC using the official PTA SMS service, what you can and cannot check about a SIM owner, and how to block SIMs you do not use."
 seo_title: "How to Check SIMs on Your CNIC and SIM Owner Name"
 seo_description: "Check how many SIMs are registered on your CNIC by SMS to 668, learn the truth about checking a SIM owner name, and how to close unknown SIMs."
+keywords: "sim owner check, sim details check online, how many sims on my cnic, sim information pakistan, check sim number owner, pta sim check, sim owner name check, 668 sim check, sim database pakistan"
 most_searched: true
 ---
 To check **how many SIMs are registered on your CNIC**, send your 13-digit CNIC number (without dashes) by SMS to **668**. The reply shows the numbers that are registered in your name. To check the **name of the owner of a SIM**, please note this: there is no official public service that lets you see the owner's name of someone else's number. This is to protect people's privacy, and websites that claim to do it are not reliable or safe.

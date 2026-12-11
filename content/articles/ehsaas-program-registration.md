@@ -6,6 +6,7 @@ image: "/uploads/ehsaas-program-registration.svg"
 description: "A complete guide to Ehsaas Program registration: what the program is, who can apply, documents needed and step-by-step ways to register safely."
 seo_title: "Ehsaas Program Registration – Complete Guide to Apply"
 seo_description: "Ehsaas Program registration explained: eligibility, documents, how to register through BISP and how to check your status without paying agents."
+keywords: "ehsaas program registration, ehsaas program check online, ehsaas rashan program, ehsaas 8171, ehsaas registration online, benazir income support program, ehsaas program eligibility, ehsaas payment check"
 most_searched: true
 ---
 **Ehsaas Program registration** is done through the Benazir Income Support Programme (BISP) system. In simple words: first check your eligibility with your CNIC on the 8171 service, and if your household is not yet in the survey, visit your nearest BISP Tehsil office with your original CNIC and family documents to be registered. Registration is free of charge.

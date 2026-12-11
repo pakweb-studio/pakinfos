@@ -6,6 +6,7 @@ image: "/uploads/check-cnic-information-online.svg"
 description: "Learn what CNIC information you can check online, how to track a NADRA application, how to verify your own CNIC details and how to avoid fake CNIC check websites."
 seo_title: "How to Check CNIC Information Online – NADRA Guide"
 seo_description: "Check CNIC information online the safe way: track your NADRA application, verify your own details, understand the 13 digits of a CNIC and avoid fake sites."
+keywords: "cnic check online, cnic information check, nadra cnic check, cnic number check, check cnic details online, cnic verification online, nadra online, cnic status check, pakistan cnic check"
 most_searched: true
 ---
 You can check **your own CNIC information online** through the official NADRA services: use the Pak-Identity online portal to view or apply for CNIC services, and track an application with the tracking ID on NADRA's official website or by SMS. There is **no public service** that lets anyone view another person's CNIC details, and websites that claim to show "CNIC information" of any number are unsafe.

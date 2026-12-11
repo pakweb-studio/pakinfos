@@ -6,6 +6,7 @@ image: "/uploads/government-of-pakistan-medicine-application-download.svg"
 description: "Learn how to download the Government of Pakistan medicine application safely from the official app store listing, verify the publisher and avoid fake medicine apps."
 seo_title: "Govt of Pakistan Medicine Application Download – Safe Guide"
 seo_description: "Download the Government of Pakistan medicine application safely: official Google Play and App Store steps, publisher verification and fake app warnings."
+keywords: "govt of pakistan medicine app, medicine price check app pakistan, drap medicine app, medicine application download, check medicine price online, generic medicine pakistan, medicine rate list"
 most_searched: false
 ---
 To **download the Government of Pakistan medicine application** safely, always install it from the official listing on Google Play (Android) or the Apple App Store (iPhone), and check that the publisher is a government department before you install. Never download the app from random websites, WhatsApp links or unknown download buttons, because fake copies are common.

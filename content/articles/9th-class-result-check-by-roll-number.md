@@ -6,6 +6,7 @@ image: "/uploads/9th-class-result-check-by-roll-number.svg"
 description: "How to check your 9th class result by roll number on the website of your education board, with tips for all major boards in Pakistan and what to do after the result."
 seo_title: "9th Class Result – Check by Roll Number (All Boards)"
 seo_description: "Check your 9th class result by roll number for all boards of Pakistan. Step-by-step guide, grading system, rechecking and what to do if the result does not open."
+keywords: "9th class result, class 9 result check online, 9th result by roll number, board result 9th class, punjab board 9th result, lahore board result, 9th class result check, matric part 1 result, result check by name, board result online"
 most_searched: true
 ---
 To check your **9th class result by roll number**, open the official website of your Board of Intermediate and Secondary Education (BISE), find the "Results" section, choose "SSC Part I" or "9th Class", type your roll number, select the exam year and session, and press the search button. Your marks, grade and pass or fail status appear on the screen.

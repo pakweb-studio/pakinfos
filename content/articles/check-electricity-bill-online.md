@@ -6,6 +6,7 @@ image: "/uploads/check-electricity-bill-online.svg"
 description: "Check your electricity bill online by reference number in a few minutes. Includes WAPDA company websites, the PITC bill portal, K-Electric and how to read your bill."
 seo_title: "How to Check Electricity Bill Online by Reference Number"
 seo_description: "How to check your electricity bill online by reference number for LESCO, MEPCO, FESCO, IESCO, GEPCO, PESCO, HESCO, K-Electric and more. Easy steps."
+keywords: "electricity bill check online, bijli ka bill check, lesco bill check online, duplicate electricity bill, wapda bill check, electricity bill pakistan, bill check online by reference number, iesco bill, fesco bill check"
 most_searched: true
 ---
 To **check your electricity bill online by reference number**, open the website of your electricity company (or the online bill portal of the power distribution companies), type the 14-digit reference number printed on an old bill and press the search button. Your latest bill appears on the screen, and you can view it, save it or print a copy.

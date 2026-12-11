@@ -6,6 +6,7 @@ image: "/uploads/pakistan-us-talks-latest-update.svg"
 description: "Pakistan and the US held their first formal political talks in a decade in Islamabad. Deputy PM Ishaq Dar met US Under Secretary Allison Hooker. Trade, energy and counterterrorism were discussed."
 seo_title: "Pakistan US Talks Latest Update – Trade & Tariff Agreement"
 seo_description: "Pakistan-US talks in Islamabad: Ishaq Dar met Allison Hooker, counterterrorism, trade, investment and energy discussed, tariff agreement said to be close."
+keywords: "pakistan us talks, pakistan america relations, ishaq dar us talks, pakistan us trade, latest pakistan news today, pakistan foreign policy, us pakistan agreement"
 most_searched: true
 ---
 **Pakistan and the United States have held their first formal political talks in a decade**, in Islamabad. Deputy Prime Minister and Foreign Minister **Ishaq Dar** met US Under Secretary of State **Allison Hooker**, and both sides discussed counterterrorism, trade, investment and energy. Pakistan's finance minister has said a **tariff and trade agreement with the US is close**.

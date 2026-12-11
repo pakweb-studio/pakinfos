@@ -6,6 +6,7 @@ image: "/uploads/bisp-8171-check-online.svg"
 description: "Learn how to do a BISP 8171 check online with your CNIC, by SMS or on the web portal, and what to do if your payment status shows a problem."
 seo_title: "BISP 8171 Check Online by CNIC – Payment Status Guide"
 seo_description: "BISP 8171 check online: see your Benazir Kafaalat eligibility and payment status by CNIC using the 8171 web portal or SMS. Simple steps and safety tips."
+keywords: "bisp 8171 check online, 8171 web portal, 8171 payment check, bisp check online by cnic, 8171 sms check, benazir kafaalat program, bisp eligibility check, 8171 check, bisp payment status, ehsaas 8171"
 most_searched: true
 ---
 The quickest way to do a **BISP 8171 check online** is to open the official 8171 web portal, type your 13-digit CNIC number, enter the verification code shown on the screen and press submit. You can also send your CNIC number by SMS to **8171**. The reply tells you whether your household is eligible and what to do next.

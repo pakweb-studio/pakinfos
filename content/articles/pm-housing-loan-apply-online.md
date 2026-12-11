@@ -6,6 +6,7 @@ image: "/uploads/pm-housing-loan-apply-online.svg"
 description: "Learn how to apply online for the PM Housing Loan under the Apna Ghar programme: eligibility, documents, application steps and tips for fast approval."
 seo_title: "PM Housing Loan Apply Online – Apna Ghar Eligibility Guide"
 seo_description: "PM Housing Loan apply online guide: Apna Ghar programme eligibility, loan amount, documents, online application steps and tips. Confirm latest details officially."
+keywords: "pm housing loan, apna ghar scheme, prime minister housing scheme, housing loan apply online, low cost housing pakistan, mera ghar mera ashiana, home loan pakistan, housing scheme eligibility"
 most_searched: true
 ---
 The **PM Housing Loan** under the Apna Ghar programme helps Pakistani families build or buy their own home through subsidised bank loans. Eligible applicants can apply online through participating banks, and the government supports the loan so that monthly installments stay lower than normal market rates.

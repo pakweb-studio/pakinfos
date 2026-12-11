@@ -57,6 +57,9 @@ CATEGORIES = [
     dict(slug="rates-prices", name="Rates & Prices", menu="Rates & Prices",
          desc="Gold rate, dollar rate, Bitcoin price, petrol price and other daily rates in Pakistan and the world.",
          intro="Daily rates people search for every day: gold rate per tola in Pakistan, dollar to rupee rate, Bitcoin price, petrol and diesel prices, silver rate and other market prices, with the date clearly written on every update."),
+    dict(slug="sports", name="Sports", menu="Sports",
+         desc="Cricket matches, teams, players, PSL, World Cup and live score guides in easy words.",
+         intro="Cricket and sports topics people search for most: Pakistan matches, T20 World Cup, PSL teams and players, live scores and how to watch matches, explained in simple English."),
 ]
 CAT_BY_NAME = {c["name"]: c for c in CATEGORIES}
 
@@ -386,6 +389,7 @@ def load_articles():
             seo_title=str(fm.get("seo_title", "") or "").strip() or title,
             seo_description=str(fm.get("seo_description", "") or "").strip() or desc,
             most=bool(fm.get("most_searched", False)),
+            keywords=str(fm.get("keywords", "") or "").strip(),
             html=body_html, toc=[h for h in heads if h[0] == 2],
             faq=extract_faq(body), minutes=max(1, int(math.ceil(words / 200.0))),
             url="/articles/%s/" % p.stem,
@@ -447,7 +451,7 @@ class Site:
         ) % (esc(s["site_name"]), esc(s["tagline"]), esc(s["site_name"]), cats, info, self.year, esc(s["site_name"]))
 
     def page(self, title, desc, path, body, active="", og_image=None, og_type="website",
-             schema=None, noindex=False):
+             schema=None, noindex=False, keywords=""):
         s = self.s
         canonical = self.abs(path)
         img = self.abs(og_image or "/assets/default-cover.svg")
@@ -467,7 +471,8 @@ class Site:
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
             '<meta name="google-site-verification" content="aN85jF856H3LJnb4HxjMnkh8Og-Mqv5ECd1m7Z1QiVU">'
             '<title>%s</title><meta name="description" content="%s">'
-            '%s<link rel="canonical" href="%s">'
+            + ('<meta name="keywords" content="%s">' % esc(keywords) if keywords else '')
+            + '%s<link rel="canonical" href="%s">'
             '<meta name="theme-color" content="#0b2a5b">'
             '<link rel="icon" href="/favicon.svg" type="image/svg+xml">'
             '<meta property="og:site_name" content="%s"><meta property="og:type" content="%s">'
@@ -494,6 +499,13 @@ class Site:
             '<p class="excerpt">%s</p></div></article>'
         ) % (a["url"], esc(a["image"]+"?v=2"), ' loading="lazy"' if lazy else "", a["cat"]["slug"], esc(a["cat"]["name"]),
              a["url"], esc(a["title"]), a["minutes"], esc(a["description"]))
+
+    def tags(self, a):
+        ks = [k.strip() for k in a.get("keywords", "").split(",") if k.strip()]
+        if not ks:
+            return ""
+        pills = "".join('<span class="tag">%s</span> ' % esc(k) for k in ks)
+        return '<div class="article-tags"><strong>Tags:</strong> %s</div>' % pills
 
     def grid(self, arts):
         return '<div class="grid">%s</div>' % "".join(self.card(a, lazy=(i > 2)) for i, a in enumerate(arts))
@@ -576,13 +588,13 @@ class Site:
             '<a class="tag" href="/category/%s/">%s</a><h1>%s</h1>'
             '<p class="meta">%d min read</p>%s'
             '<figure class="hero-img"><img src="%s" alt="%s" width="1200" height="630" fetchpriority="high"></figure>'
-            '%s<div class="article-body">%s</div>%s'
+            '%s<div class="article-body">%s</div>%s%s'
             '<section class="related"><h2>Related Articles</h2>%s</section></article>'
             '<aside class="sidebar"><div class="side-box"><h2>Most Searched</h2><ul>%s</ul></div>'
             '<div class="side-box"><h2>Categories</h2><ul>%s</ul></div></aside></div>'
         ) % (c["slug"], esc(c["name"]), c["slug"], esc(c["name"]), esc(a["title"]),
              a["minutes"], self.share(a),
-             esc(a["image"]+"?v=2"), esc(a["title"]), toc, a["html"], self.share(a), self.grid(related), side, catlinks)
+             esc(a["image"]+"?v=2"), esc(a["title"]), toc, a["html"], self.tags(a), self.share(a), self.grid(related), side, catlinks)
         url = self.abs(a["url"])
         img = self.abs(a["image"])
         schema = [
@@ -606,7 +618,7 @@ class Site:
         if s["site_name"].lower() not in title.lower() and len(title) < 50:
             title = "%s | %s" % (title, s["site_name"])
         return self.page(title, a["seo_description"], a["url"], body, active=c["slug"], og_image=a["image"],
-                         og_type="article", schema=schema)
+                         og_type="article", schema=schema, keywords=a["keywords"])
 
     def static_page(self, key, title):
         p = CONTENT / "pages" / ("%s.md" % key)

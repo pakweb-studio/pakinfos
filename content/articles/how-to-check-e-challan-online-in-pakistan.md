@@ -6,6 +6,7 @@ image: "/uploads/how-to-check-e-challan-online-in-pakistan.svg"
 description: "Learn how to check your traffic e-challan online in Pakistan by vehicle number or CNIC, how to pay it through PSID, bank or mobile app, and how to avoid fake challan SMS."
 seo_title: "E-Challan Check Online Pakistan – By Vehicle Number & CNIC"
 seo_description: "Check your e-challan online in Pakistan by vehicle number or CNIC. Punjab PSID, Sindh and Islamabad methods, online payment steps and fake SMS warnings."
+keywords: "e challan check online, echallan psca, e challan punjab check, traffic challan check online, e challan by vehicle number, psid challan check, lahore e challan, e challan pay online, safe city challan check"
 most_searched: true
 ---
 You can **check your e-challan online in Pakistan** in a few minutes using your vehicle registration number or your CNIC. In Punjab, traffic challans are checked and paid through the PSID system, while Sindh (including Karachi) and Islamabad have their own official traffic police services. Checking early is important, because unpaid challans can create problems when you renew your vehicle documents, transfer a vehicle or travel.

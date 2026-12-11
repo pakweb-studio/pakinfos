@@ -6,6 +6,7 @@ image: "/uploads/pm-laptop-scheme-apply-online.svg"
 description: "How to apply for the PM Laptop Scheme online: who is eligible, documents you need, step-by-step registration and how to avoid fake websites."
 seo_title: "PM Laptop Scheme Apply Online – Eligibility & Registration"
 seo_description: "PM Laptop Scheme apply online: eligibility for university students, documents, registration steps, merit list information and safety tips."
+keywords: "pm laptop scheme, prime minister laptop scheme apply online, laptop scheme registration, free laptop scheme pakistan, hec laptop scheme, laptop scheme eligibility, pm youth laptop"
 most_searched: true
 ---
 To **apply online for the PM Laptop Scheme**, a student must be enrolled in a public-sector or HEC-recognized university or college, register on the official scheme website while applications are open, fill in the form with correct academic and personal details, and wait for the merit list. Laptops are given only to selected students based on merit and the scheme rules.

@@ -6,6 +6,7 @@ image: "/uploads/matric-date-sheet.svg"
 description: "Find out when matric board exams usually start in Pakistan, how and where to see your official date sheet, and how to prepare for admission, roll number slips and exam day."
 seo_title: "Matric Date Sheet – When Do Board Exams Start?"
 seo_description: "When do matric (SSC) board exams start? Learn the usual exam months, how to check your board's official date sheet, roll number slips and exam day tips."
+keywords: "matric date sheet, 10th class date sheet, matric exams date sheet, board date sheet punjab, class 10 date sheet, matric practical date sheet, date sheet board exams"
 most_searched: true
 ---
 Matric (SSC) annual board exams in Pakistan usually begin **between late February and April**, depending on your education board and the year. The **official date sheet** is published on the website of your board, normally a few weeks before the papers start. Because dates are different for each board, always follow the notice of your own board.

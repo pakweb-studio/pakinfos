@@ -6,6 +6,7 @@ image: "/uploads/petrol-price-in-pakistan-today.svg"
 description: "Petrol price in Pakistan today: petrol is Rs 315 per litre and high-speed diesel is Rs 332 per litre after a small cut. See why fuel prices change and how to save petrol."
 seo_title: "Petrol Price in Pakistan Today – Petrol & Diesel Rate"
 seo_description: "Petrol price in Pakistan today is Rs 315 per litre and diesel Rs 332 per litre. Check the latest fuel rates, why they change and simple fuel-saving tips."
+keywords: "petrol price in pakistan, petrol price today, fuel price in pakistan, diesel price in pakistan, petrol rate today, ogra petrol price, petrol price per litre pakistan, fuel rate in pakistan"
 most_searched: true
 ---
 The **petrol price in Pakistan today is Rs 315 per litre**, unchanged for the current fortnight. The price of **high-speed diesel has been cut by Rs 3 to Rs 332 per litre**. Diesel is the fuel used by trucks, buses, tractors and many generators, so even a small change in its price affects transport fares and the price of food and other goods.
