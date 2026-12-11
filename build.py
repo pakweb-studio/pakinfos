@@ -465,6 +465,7 @@ class Site:
         return (
             '<!doctype html>\n<html lang="en"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
+            '<meta name="google-site-verification" content="aN85jF856H3LJnb4HxjMnkh8Og-Mqv5ECd1m7Z1QiVU">'
             '<title>%s</title><meta name="description" content="%s">'
             '%s<link rel="canonical" href="%s">'
             '<meta name="theme-color" content="#0b2a5b">'
