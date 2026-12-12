@@ -1,15 +1,15 @@
 ---
 title: "Bitcoin Price Today — BTC Rate in USD and Pakistani Rupees"
 category: "Rates & Prices"
-date: 2026-12-11
+date: 2026-12-12
 image: "/uploads/bitcoin-price-today.svg"
-description: "Bitcoin price today: 1 BTC is about $46,900, which is roughly Rs 12.96 million. See how the BTC rate is checked and why it moves."
+description: "Bitcoin price today: 1 BTC is about $47,700, which is roughly Rs 13.18 million. See how the BTC rate is checked and why it moves."
 seo_title: "Bitcoin Price Today – BTC to USD and PKR Rate"
-seo_description: "Bitcoin price today: 1 BTC is about $46,900 (about Rs 12.96 million). Learn how to check the live BTC rate safely."
+seo_description: "Bitcoin price today: 1 BTC is about $47,700 (about Rs 13.18 million). Learn how to check the live BTC rate safely."
 keywords: "bitcoin price today, btc price, bitcoin rate in pakistan, bitcoin price in pkr, btc to pkr, bitcoin live price, crypto price today, bitcoin rate today, btc usd price"
 most_searched: true
 ---
-The **Bitcoin price today is about $46,900 for 1 BTC**. At today's dollar rate of about Rs 276.26, one Bitcoin is worth roughly **Rs 12.96 million (about Rs 1.30 crore)** in Pakistani rupees.
+The **Bitcoin price today is about $47,700 for 1 BTC**, up from yesterday. At today's dollar rate of about Rs 276.26, one Bitcoin is worth roughly **Rs 13.18 million (about Rs 1.32 crore)** in Pakistani rupees.
 
 Bitcoin trades 24 hours a day, 7 days a week, in every country. Its price can move up or down by thousands of dollars in a single day, so the figure above is the rate at the time of writing, not a fixed price.
 
@@ -17,10 +17,10 @@ Bitcoin trades 24 hours a day, 7 days a week, in every country. Its price can mo
 
 | Item | Rate |
 | --- | --- |
-| 1 Bitcoin (BTC) in US dollars | About $46,900 |
-| 1 Bitcoin in Pakistani rupees | About Rs 12,957,000 |
-| 0.1 BTC | About $4,690 |
-| 0.01 BTC | About $469 |
+| 1 Bitcoin (BTC) in US dollars | About $47,700 |
+| 1 Bitcoin in Pakistani rupees | About Rs 13,178,000 |
+| 0.1 BTC | About $4,770 |
+| 0.01 BTC | About $477 |
 
 Small parts of a Bitcoin can be bought. You do not need to buy one full coin — most people start with a very small amount, such as $10 or $50 worth.
 
@@ -54,7 +54,7 @@ Because of this, Bitcoin is called a **high-risk** asset. Its price has fallen m
 
 ### What is the Bitcoin price today in Pakistan?
 
-Today, 1 BTC is about $46,900, which is roughly Rs 12.96 million at a dollar rate of about Rs 276.26. The rupee figure changes with both the Bitcoin price and the dollar rate.
+Today, 1 BTC is about $47,700, which is roughly Rs 13.18 million at a dollar rate of about Rs 276.26. The rupee figure changes with both the Bitcoin price and the dollar rate.
 
 ### Can I buy a small part of a Bitcoin?
 
@@ -70,4 +70,4 @@ No investment is fully safe, and Bitcoin is one of the riskiest because its pric
 
 ## Summary
 
-The Bitcoin price today is about $46,900 per BTC, roughly Rs 12.96 million. Check the live rate before making any decision, remember that the price changes every minute, and stay away from anyone promising guaranteed profit.
+The Bitcoin price today is about $47,700 per BTC, roughly Rs 13.18 million. Check the live rate before making any decision, remember that the price changes every minute, and stay away from anyone promising guaranteed profit.
