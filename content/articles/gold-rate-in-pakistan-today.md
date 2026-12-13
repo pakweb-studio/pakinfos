@@ -1,7 +1,7 @@
 ---
 title: "Gold Rate in Pakistan Today — 24K Price Per Tola"
 category: "Rates & Prices"
-date: 2026-12-12
+date: 2026-12-13
 image: "/uploads/gold-rate-in-pakistan-today.svg"
 description: "Gold rate in Pakistan today: 24-karat gold is Rs 395,536 per tola. See 22K, 21K and 18K rates and how the daily rate is decided."
 seo_title: "Gold Rate in Pakistan Today – 24K Per Tola Price"
@@ -9,7 +9,7 @@ seo_description: "Gold rate in Pakistan today: 24K gold Rs 395,536 per tola and 
 keywords: "gold rate today, gold price in pakistan, gold rate in pakistan today per tola, 24k gold rate pakistan, gold rate per gram pakistan, sona ka rate aaj, silver rate in pakistan, gold price today pakistan, sarafa gold rate"
 most_searched: true
 ---
-The **gold rate in Pakistan today is Rs 395,536 per tola** for 24-karat gold. The price of 10 grams of 24-karat gold is **Rs 339,108**. The rate rose by Rs 6,400 per tola from yesterday, when it was Rs 389,136, according to the All Pakistan Sarafa Gems and Jewellers Association (APGJSA).
+The **gold rate in Pakistan today is Rs 395,536 per tola** for 24-karat gold. The price of 10 grams of 24-karat gold is **Rs 339,108**. The rate is unchanged today because the sarafa market is closed at the weekend, so the latest rate announced by the All Pakistan Sarafa Gems and Jewellers Association (APGJSA) remains in place. In the last working session it had risen by Rs 6,400 per tola.
 
 Gold rates change every working day, and sometimes during the day as well. This page explains today's rate, the rates for other purities, why the price moves, and what to check before you buy or sell gold in Pakistan.
 
@@ -24,9 +24,9 @@ Gold rates change every working day, and sometimes during the day as well. This 
 
 One tola is equal to **11.664 grams**. The 22K, 21K and 18K figures above are calculated from the 24K rate, because the association mainly announces the 24-karat rate. Jewellery shops may quote slightly different prices in different cities, and making charges are always extra.
 
-## Why Did the Gold Price Rise Today?
+## Why Is the Gold Price Unchanged Today?
 
-The local gold price follows two things: the international gold price and the value of the Pakistani rupee against the US dollar. Today the international price rose by about $64 per ounce to around **$3,730 per ounce**, so the Pakistan rate also moved up, although it is still below Rs 400,000 per tola.
+The local gold price follows two things: the international gold price and the value of the Pakistani rupee against the US dollar. The international market is also closed at the weekend, with gold last trading around **$3,730 per ounce**, so the Pakistan rate has stayed below Rs 400,000 per tola today.
 
 In simple words:
 
@@ -49,7 +49,7 @@ When you buy jewellery, always ask three things: the karat, the exact weight in 
 
 ## Silver Rate Today
 
-Silver also rose today. The price of 24-karat silver increased by Rs 90 to **Rs 4,859 per tola**, according to the sarafa association.
+Silver is also unchanged today at **Rs 4,859 per tola** for 24-karat silver, according to the sarafa association.
 
 ## Frequently Asked Questions
 
@@ -71,4 +71,4 @@ Nobody can promise tomorrow's price. Gold is normally bought for long-term savin
 
 ## Summary
 
-The gold rate in Pakistan today is Rs 395,536 per tola for 24K gold, up Rs 6,400 from yesterday. Always confirm the latest rate on the day you buy or sell, because gold prices change daily with the world market and the dollar rate.
+The gold rate in Pakistan today is Rs 395,536 per tola for 24K gold, unchanged at the weekend. Always confirm the latest rate on the day you buy or sell, because gold prices change daily with the world market and the dollar rate.
