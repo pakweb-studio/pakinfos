@@ -57,16 +57,16 @@ Pakistan's quick response also shows the close friendship between the two countr
 
 ## Frequently Asked Questions
 
-**What is Cyclone Kaani?**
+### What is Cyclone Kaani?
 Cyclone Kaani is the storm that hit the Maldives and damaged homes, schools, health centres, offices, farmland and public property on several islands.
 
-**What has Pakistan announced?**
+### What has Pakistan announced?
 Pakistan has announced urgent humanitarian assistance for the Maldives and said it stands ready to extend all possible help for relief and recovery.
 
-**Who expressed support from Pakistan?**
+### Who expressed support from Pakistan?
 Prime Minister Shehbaz Sharif, President Asif Ali Zardari and Deputy Prime Minister Ishaq Dar all expressed sorrow and solidarity with the Maldivian people.
 
-**Are the aid details confirmed?**
+### Are the aid details confirmed?
 Not fully yet. Officials have confirmed urgent dispatch, but the items, quantity and arrival details are still to be announced.
 
 ## Summary

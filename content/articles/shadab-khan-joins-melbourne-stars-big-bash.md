@@ -49,16 +49,16 @@ Pakistan players are in high demand in franchise leagues around the world right 
 
 ## Frequently Asked Questions
 
-**Which Big Bash team has Shadab Khan joined?**
+### Which Big Bash team has Shadab Khan joined?
 Reports say he has agreed a deal with Melbourne Stars, his first stint with that franchise.
 
-**What is still pending?**
+### What is still pending?
 His No Objection Certificate from the Pakistan Cricket Board, after which he will join the squad.
 
-**Who is the other Pakistani in the Big Bash?**
+### Who is the other Pakistani in the Big Bash?
 Fast bowler Haris Rauf, who is with Adelaide Strikers.
 
-**Has Shadab played in the Big Bash before?**
+### Has Shadab played in the Big Bash before?
 Yes, he has played for other Big Bash franchises before; Melbourne Stars will be his fifth Big Bash club.
 
 ## Summary

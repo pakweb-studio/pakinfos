@@ -56,16 +56,16 @@ Expanding support to 178,000 students, and opening the door to Sindh students on
 
 ## Frequently Asked Questions
 
-**How many students will get Honhaar scholarships?**
+### How many students will get Honhaar scholarships?
 The chief minister directed that 178,000 eligible students receive scholarships on merit.
 
-**Are Sindh students included?**
+### Are Sindh students included?
 Yes, Sindh students are to be included strictly on merit, but the detailed rules are still to be published.
 
-**Which laptops were approved?**
+### Which laptops were approved?
 New advanced Apple laptops were approved under the CM Laptop Scheme, blue for boys and pink for girls. The exact model is not announced yet.
 
-**Can I apply now?**
+### Can I apply now?
 No new application round has been announced and the portal shows applications closed. Wait for the official notification.
 
 ## Summary

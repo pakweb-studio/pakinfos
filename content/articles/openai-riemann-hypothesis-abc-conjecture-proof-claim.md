@@ -55,16 +55,16 @@ Until then, the honest headline is a claim being tested, not a finished victory.
 
 ## Frequently Asked Questions
 
-**Has AI really solved the Riemann hypothesis?**
+### Has AI really solved the Riemann hypothesis?
 OpenAI claims its internal model produced a proof, and computer checks of the formal proof passed. Experts still need to confirm the formal statement matches the real problem.
 
-**What is the abc conjecture?**
+### What is the abc conjecture?
 It is a deep conjecture about coprime whole numbers where a plus b equals c, limiting how large c can be compared with the prime factors involved.
 
-**What is Lean?**
+### What is Lean?
 Lean is proof assistant software that checks mathematical proofs step by step by computer.
 
-**Why are experts cautious?**
+### Why are experts cautious?
 Because earlier AI maths manuscripts contained errors, and a computer check is only as good as the statement being checked.
 
 ## Summary

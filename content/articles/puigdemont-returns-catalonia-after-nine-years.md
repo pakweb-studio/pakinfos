@@ -47,16 +47,16 @@ Support for independence has slipped, his party is trailing in the polls, and th
 
 ## Frequently Asked Questions
 
-**Who is Carles Puigdemont?**
+### Who is Carles Puigdemont?
 He is the former president of Catalonia and leader of the Together for Catalonia party, who led the failed independence bid and then lived in exile in Belgium.
 
-**Why could he return now?**
+### Why could he return now?
 Spanish courts applied an amnesty law, closed the criminal case against him and lifted his arrest warrant.
 
-**How long was he in exile?**
+### How long was he in exile?
 Nine years, mostly living in Waterloo, Belgium.
 
-**What will he do next?**
+### What will he do next?
 He plans to unveil a new roadmap for Catalan independence at a conference in Barcelona this week.
 
 ## Summary

@@ -52,16 +52,16 @@ That argument is now in front of regulators in several countries. Their decision
 
 ## Frequently Asked Questions
 
-**Is WhatsApp removing all AI?**
+### Is WhatsApp removing all AI?
 No. Meta AI stays. Only outside general-purpose AI assistants are being removed in most countries.
 
-**Will my normal WhatsApp chats be affected?**
+### Will my normal WhatsApp chats be affected?
 No. Chats with people, groups and business support bots are not the target of this rule.
 
-**Which countries are exempt?**
+### Which countries are exempt?
 Europe, Brazil and Turkey are exempt for now because regulators there stepped in.
 
-**What happens to Instinct users?**
+### What happens to Instinct users?
 Instinct stops working on WhatsApp in most countries and is moving users to its app and other messaging channels.
 
 ## Summary
