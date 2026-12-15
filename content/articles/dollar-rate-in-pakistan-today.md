@@ -1,15 +1,15 @@
 ---
 title: "Dollar Rate in Pakistan Today — USD to PKR Rate"
 category: "Rates & Prices"
-date: 2026-12-14
+date: 2026-12-15
 image: "/uploads/dollar-rate-in-pakistan-today.svg"
-description: "Dollar rate in Pakistan today: 1 USD is about Rs 276.40 in the interbank market. See open market buying and selling rates."
+description: "Dollar rate in Pakistan today: 1 USD is about Rs 276.25 in the interbank market. See open market buying and selling rates."
 seo_title: "Dollar Rate in Pakistan Today – USD to PKR"
-seo_description: "Dollar rate in Pakistan today: interbank about Rs 276.40, open market buying about Rs 277.25 and selling about Rs 279.00 per USD."
+seo_description: "Dollar rate in Pakistan today: interbank about Rs 276.25, open market buying about Rs 277.15 and selling about Rs 279.05 per USD."
 keywords: "dollar rate in pakistan today, usd to pkr, dollar price in pakistan, usd pkr rate today, dollar to pakistani rupees, open market dollar rate, interbank dollar rate, currency rate pakistan, dollar rate today"
 most_searched: true
 ---
-The **dollar rate in Pakistan today is about Rs 276.40 per US dollar** in the interbank market, with interbank buying quoted at about **Rs 276.15** and selling at about **Rs 276.65**. In the open market, dealers are buying dollars at about **Rs 277.25** and selling at about **Rs 279.00**.
+The **dollar rate in Pakistan today is about Rs 276.25 per US dollar** in the interbank market, with interbank buying quoted at about **Rs 276.15** and selling at about **Rs 276.65**. In the open market, dealers are buying dollars at about **Rs 277.15** and selling at about **Rs 279.05**.
 
 There are always two dollar rates in Pakistan, and they are not the same. This page explains both rates, why they differ, and how to get a fair rate when you exchange money.
 
@@ -17,9 +17,9 @@ There are always two dollar rates in Pakistan, and they are not the same. This p
 
 | Market | 1 USD Rate |
 | --- | --- |
-| Interbank rate | About Rs 276.40 (buying Rs 276.15, selling Rs 276.65) |
-| Open market buying rate | About Rs 277.25 |
-| Open market selling rate | About Rs 279.00 |
+| Interbank rate | About Rs 276.25 (buying Rs 276.15, selling Rs 276.65) |
+| Open market buying rate | About Rs 277.15 |
+| Open market selling rate | About Rs 279.05 |
 
 The **buying rate** is what a dealer pays you when you sell your dollars. The **selling rate** is what you pay when you buy dollars from the dealer. The selling rate is always higher — that difference is the dealer's profit.
 
@@ -48,7 +48,7 @@ The **open market rate** is the rate at currency exchange shops. It is normally 
 
 ### What is 1 dollar in Pakistani rupees today?
 
-Today, 1 US dollar is about Rs 276.40 in the interbank market and about Rs 279.00 when buying from the open market.
+Today, 1 US dollar is about Rs 276.25 in the interbank market and about Rs 279.05 when buying from the open market.
 
 ### Why is the Google dollar rate lower than the shop rate?
 
@@ -56,7 +56,7 @@ Google shows a mid-market reference rate, close to the interbank rate. Exchange 
 
 ### How much is 100 dollars in rupees today?
 
-At the interbank rate of about Rs 276.40, 100 dollars is about Rs 27,640. In the open market you would pay roughly Rs 27,900 to buy 100 dollars, and receive roughly Rs 27,725 when selling 100 dollars.
+At the interbank rate of about Rs 276.25, 100 dollars is about Rs 27,625. In the open market you would pay roughly Rs 27,905 to buy 100 dollars, and receive roughly Rs 27,715 when selling 100 dollars.
 
 ### Does the dollar rate change on weekends?
 
@@ -64,4 +64,4 @@ The interbank market is closed on weekends, so the official rate stays at Friday
 
 ## Summary
 
-The dollar rate in Pakistan today is about Rs 276.40 in the interbank market, with open market buying near Rs 277.25 and selling near Rs 279.00. Always confirm the live rate at a licensed exchange company before exchanging money.
+The dollar rate in Pakistan today is about Rs 276.25 in the interbank market, with open market buying near Rs 277.15 and selling near Rs 279.05. Always confirm the live rate at a licensed exchange company before exchanging money.
