@@ -3,7 +3,7 @@ title: "Punjab Winter Vacations Announced: Schools and Colleges Holidays Schedul
 category: "Education & Results"
 date: 2026-12-21
 image: "/uploads/punjab-winter-vacations-schools-colleges-holidays-today.svg"
-description: "Punjab winter vacations schedule: schools closed December 24 to January 15, reopening January 18. Matric and Inter holidays cut by one week with winter camps."
+description: "Punjab winter vacations schedule: schools closed December 24 to January 15, colleges December 24 to January 9 reopening January 11, BS classes and exams continue."
 seo_title: "Punjab Winter Vacations Schools Colleges Holidays Schedule"
 seo_description: "Punjab winter vacations announced for schools December 24 to January 15, reopening January 18. Matric and Inter one week cut, colleges schedule reported."
 keywords: "punjab winter vacations, winter vacations punjab schools, school holidays punjab, punjab schools closed december, winter holidays colleges punjab, matric winter vacations punjab, inter winter holidays, punjab education department notification, schools reopen january punjab, winter vacations pakistan, school winter holidays schedule, punjab winter break"
@@ -34,13 +34,13 @@ These camps are meant for board examination preparation, including revision of i
 
 So if you are in Class 9, 10, 11 or 12, do not assume your holidays are exactly the same as younger classes. **Ask your school office and follow its written circular** for camp dates and reopening.
 
-## Colleges and Universities: Reported Schedule, Notification Awaited
+## Colleges: Official Notification Announced, December 24 to January 9
 
-News reports say Punjab colleges and universities will also observe winter holidays from **December 24 to January 10**. This schedule has been reported for both public and private colleges and universities.
+The Punjab Higher Education Department has now issued the **official notification** for college winter vacations. All **public and private colleges across Punjab will remain closed from December 24 to January 9**, and colleges will **reopen on Monday, January 11**, when regular classes resume.
 
-But there is one important point: at the time of reporting, the **official notification for colleges and universities was still expected**. That means college and university students should treat the December 24 to January 10 schedule as **reported, not fully confirmed**, until their own institution issues its notice.
+There are two important exceptions in the notification. First, **four-year BS programmes will continue** according to the academic calendars of their respective universities, so BS students may still have classes or activities during the break depending on their university schedule. Second, **examinations and practical assessments will not be postponed**; they will be held on the dates already announced by the relevant boards and universities.
 
-Colleges and universities do not automatically follow the school notification. They come under a different department and usually announce their own calendar. Always confirm with your college or university before making travel plans.
+This college notification is separate from the school notification. College students should follow the December 24 to January 9 schedule and their own college notice, while BS students must check their university calendar. Universities themselves follow their own academic calendars unless their administration announces otherwise.
 
 ## TEVTA and DAE Students: Confirm From Your Institute
 
@@ -60,7 +60,7 @@ Fake winter vacation notifications spread every year on WhatsApp and Facebook, a
 
 1. **School students:** Note December 24 to January 15 holidays and January 18 reopening.
 2. **Matric and Inter students:** Ask your school about the one-week cut and seven-day winter camp dates.
-3. **College and university students:** Confirm the reported December 24 to January 10 schedule from your institution.
+3. **College students:** Holidays December 24 to January 9, reopening January 11. BS students follow their university calendar; exams and practicals continue as scheduled.
 4. **TEVTA and DAE students:** Confirm from your institute; do not assume school holidays apply to you.
 5. **Everyone:** Check homework, fee dates and examination schedules before the break starts.
 
@@ -80,7 +80,7 @@ No. Matric and Intermediate holidays have been announced as one week shorter, wi
 
 ### What is the winter holiday schedule for Punjab colleges and universities?
 
-Reports say December 24 to January 10 for public and private colleges and universities, but the official notification was still awaited in those reports, so students must confirm from their institution.
+The official Higher Education Department notification says all public and private colleges in Punjab will close from December 24 to January 9 and reopen on January 11. Four-year BS programmes continue under university calendars, and examinations and practicals will be held as already scheduled.
 
 ### Do Punjab school winter vacations apply to TEVTA and DAE students?
 
@@ -88,4 +88,4 @@ Not automatically. No separate TEVTA notification has been confirmed, so TEVTA a
 
 ## Summary
 
-**Punjab winter vacations for schools run from December 24 to January 15, with schools reopening on January 18** under the School Education Department notification. Matric and Intermediate students will get one week less holidays with seven-day winter camps, and exact camp dates will come from their schools. Colleges and universities have a reported December 24 to January 10 schedule, but students should wait for official confirmation from their institutions. TEVTA and DAE students must confirm from their own institutes, and everyone should beware of fake holiday notifications.
+**Punjab winter vacations for schools run from December 24 to January 15, with schools reopening on January 18** under the School Education Department notification. Matric and Intermediate students will get one week less holidays with seven-day winter camps, and exact camp dates will come from their schools. Colleges have an official December 24 to January 9 winter break, reopening January 11, with BS programmes and examinations continuing as scheduled. TEVTA and DAE students must confirm from their own institutes, and everyone should beware of fake holiday notifications.
