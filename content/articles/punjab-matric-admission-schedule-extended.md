@@ -1,80 +1,110 @@
 ---
-title: "Punjab Matric Admission Schedule Extended — Latest Update for Class 9 and 10 Students"
+title: "Punjab Matric Admission Double Fee Starts — Last Date December 28 for Class 9 and 10"
 category: "Education & Results"
-date: 2026-12-12
+date: 2026-12-22
 image: "/uploads/punjab-matric-admission-schedule-extended.svg"
-description: "Punjab boards have extended the matric admission schedule. Single fee window gets more time, then double and triple fee windows. What students must do now."
-seo_title: "Punjab Matric Admission Schedule Extended – Latest Update"
-seo_description: "Matric admission schedule extended across Punjab boards: single fee deadline moved, double and triple fee windows explained, and steps for students."
-keywords: "matric admission schedule, punjab board matric admission, class 9 admission, board admission last date, matric registration punjab, admission schedule extended, bise admission"
+description: "Punjab matric admission double fee has started for Class 9 and 10. Check the December 28 last date, triple fee schedule and board-wise steps for all nine boards."
+seo_title: "Punjab Matric Admission Double Fee Last Date December 28"
+seo_description: "Punjab board matric admission forms with double fee till December 28, triple fee till January 11. Class 9 and 10 regular and private candidate guide."
+keywords: "punjab matric admission last date, matric admission double fee, class 9 admission form last date, class 10 admission form punjab board, punjab board matric admission schedule, bise matric admission fee, matric exam admission form, punjab boards admission date, matric triple fee last date, ssc admission schedule punjab"
 most_searched: true
 ---
-**Punjab matric admission schedule** has been **extended** by the education boards, giving Class 9 and Class 10 students more time to submit their admission forms for the annual examinations. If your form is still pending, this is good news — but do not waste the extra time.
 
-This guide explains what has changed, how the single, double and triple fee windows work, and exactly what students and parents should do now.
+**Punjab matric admission with double fee has now started for Class 9 and Class 10 students**, and the last date to submit admission forms with double fee is **December 28**. Students who missed the single-fee deadline should act immediately, because after December 28 the fee will increase again to triple fee.
 
-## What Has Changed?
+This updated schedule applies to matric (SSC First Annual) forms in all nine Punjab boards, for regular and private candidates.
 
-The Punjab Boards Committee of Chairpersons has issued a revised admission timetable that applies to **all education boards in Punjab**. Under the revised schedule:
+## Punjab Matric Admission Fee Schedule Latest
 
-- The **single fee** window has been extended, so forms can still be submitted without late fee for extra days.
-- After that, a short **double fee** window follows.
-- Finally, a **triple fee** window is the last chance to submit.
+According to the revised schedule issued for Punjab boards, the admission form dates are as follows:
 
-In total, candidates have been given many extra days compared with the original plan. The examination start itself has not been changed by this extension; only the admission form schedule has moved.
+| Fee Type | Dates |
+| --- | --- |
+| Single fee | Ended December 21 |
+| **Double fee** | **December 22 to December 28** |
+| Triple fee | December 29 to January 11 |
 
-## Which Boards Does This Apply To?
+The double-fee period is running now. Do not wait until the final day, because school offices and board portals become very busy near deadlines.
 
-The revised schedule applies across Punjab, including the boards of:
+After triple fee ends on January 11, admission doors normally close. Reports about any later facility differ by board, so check your own board's official notice instead of trusting social media.
 
-| Board areas covered |
-|---|
-| Lahore, Gujranwala, Faisalabad, Rawalpindi |
-| Multan, Sargodha, Bahawalpur, Sahiwal, Dera Ghazi Khan |
+## Which Boards and Students Are Covered?
 
-Whichever Punjab board your school is registered with, the same fee-window pattern applies. Your own board's notice will confirm the exact last dates, so always check that notice or ask your school office.
+This schedule applies to all **nine Punjab boards**:
 
-## Single, Double and Triple Fee — What It Means
+- Lahore Board
+- Gujranwala Board
+- Faisalabad Board
+- Rawalpindi Board
+- Multan Board
+- Sargodha Board
+- Bahawalpur Board
+- Sahiwal Board
+- Dera Ghazi Khan Board
 
-- **Single fee:** The normal admission fee. This is the cheapest window and the one you should aim for.
-- **Double fee:** If you miss the single fee deadline, the same form costs twice as much for a short period.
-- **Triple fee:** The final window. The form costs three times the normal fee, and after this window closes, admission normally cannot be submitted.
+It covers **Class 9 and Class 10** admission forms for the SSC First Annual examinations. Both **regular candidates** studying in schools and **private candidates** are included in this schedule.
 
-The extension moves the single fee deadline later and shortens the double fee window, so missing the new single fee date will become expensive very quickly.
+Matric examinations are scheduled to start from **March 16**, so submit now and focus on revision and past papers.
 
-## What Students Should Do Now
+## What Regular Students Should Do Now
 
-1. Ask your school office today whether your admission form has been submitted.
-2. Check that your name, father's name, date of birth record, subjects and photograph are correct on the form.
-3. Confirm which fee window your form falls in and pay only through the official method your school or board tells you.
-4. Keep the fee receipt and a copy or photo of the submitted form safe.
-5. Private candidates should follow their board's online admission portal instructions carefully and submit before the single fee window ends.
+Regular students normally submit admission forms through their school. Follow these steps carefully:
 
-## Important Warnings for Parents and Students
+1. Visit or contact your school office immediately and confirm that your admission form has been prepared.
+2. Check your full name, father's name and date of birth record exactly as written in your school and board record.
+3. Verify your subjects, including elective subjects, so no wrong subject is entered.
+4. Check that your photograph is correct, clear and recent as required by the board.
+5. Ask the school about the double-fee challan and pay only through the official challan or board-approved method.
+6. Keep the paid receipt or challan copy safe until your roll number slip is issued.
 
-- Never pay admission money to an unknown person or a random mobile number. Always pay through your school or the board's official challan system.
-- A small spelling mistake in a name can create big problems on the roll number slip and result card, so check every detail.
-- Do not wait for the triple fee window. It costs much more and leaves no room if any document is missing.
-- Screenshots shared on social media can be old or fake. Trust only your board's official notice and your school.
+If you find any spelling mistake in your name or father's name, tell the school office at once. Correcting records later can take time and may require extra documents, so checking now is much easier.
 
-## Why Boards Extend the Schedule
+## What Private Candidates Should Do
 
-Boards extend admission schedules when many schools and students have not completed forms in time, so that no student loses a full year because of a short delay. The extra days are a relief, but they are also the final relief — after the triple fee window, the doors close.
+Private candidates should use their own board's official portal or board office process. Create or sign in to your account only on the official board website, fill in the admission form carefully, upload the required documents and photograph, and generate the fee challan from the portal.
+
+Before submitting, recheck your name, father's name, date of birth, subjects and examination centre details. After payment, save the challan, payment receipt and submitted form copy. If the portal shows any error, contact your board office through its official phone numbers or visit the board office instead of paying a stranger online.
+
+## Admission Fee Amounts
+
+The exact admission fee amount is **not the same for every student**. Fee amounts differ by board, class and candidate type, and double or triple fee is calculated on the applicable fee. That is why students must use the challan generated by their school or their own board portal.
+
+Do not copy a fee amount from a social media post or another board's notice. Paying a wrong amount can leave your form incomplete even if you paid before the deadline. Always match the amount on your official challan before payment.
+
+## Important Warnings for Students and Parents
+
+Admission season is also a time when fake messages spread quickly. Protect yourself with these simple rules:
+
+- Never pay admission fee to an unknown person or a personal mobile number.
+- Do not trust fake payment screenshots or edited challans sent on WhatsApp or social media.
+- Pay only through the official challan, bank or board-approved payment method.
+- Keep your original paid receipt safe and take a clear photo of it as a backup.
+- Confirm your form status from your school or board portal after payment.
+
+If someone promises admission after the final date in exchange for extra money, be very careful. No such promise should be trusted without an official board notification.
 
 ## Frequently Asked Questions
 
-### Has the matric admission schedule really been extended?
-Yes. Punjab boards have issued a revised schedule giving extra time in the single fee window, followed by double and triple fee windows.
+### What is the last date for Punjab matric admission with double fee?
 
-### Does this apply to both Class 9 and Class 10?
-Yes, the matric admission schedule covers Class 9 and Class 10 candidates appearing in the annual examinations.
+The double-fee period runs from December 22 to December 28 for Class 9 and Class 10 students in all nine Punjab boards.
 
-### What happens if I miss the single fee deadline?
-You will have to submit with double fee, and after that with triple fee, which costs much more.
+### What happens after December 28?
 
-### Where can I confirm the exact last date?
-From your own education board's official notice or your school office. Do not rely only on social media posts.
+From December 29 to January 11, admission forms can be submitted with triple fee. After that, doors normally close, so students should not wait.
+
+### Does this schedule apply to private candidates?
+
+Yes. The revised schedule covers both regular and private candidates for Class 9 and Class 10.
+
+### When will Punjab matric exams start?
+
+Matric examinations are scheduled to start from March 16. Students should complete admission now and focus on preparation.
+
+### How much is the double fee amount?
+
+The amount differs by board, class and candidate type. Use only the official challan issued by your school or board portal and do not rely on amounts shared on social media.
 
 ## Summary
 
-Punjab boards have extended the matric admission schedule, giving students extra days at single fee before double and triple fee windows begin. Check with your school today, verify your form details, pay through official channels, and keep your receipt safe.
+Punjab matric admission double fee is now running until December 28, followed by triple fee from December 29 to January 11, for Class 9 and 10 regular and private candidates in all nine Punjab boards. Check your record, subjects and photograph, pay only through the official challan, and keep your receipt safe. Submitting now will save money and let you prepare peacefully for exams starting March 16.
