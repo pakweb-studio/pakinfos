@@ -1,14 +1,23 @@
 ---
-title: "Ukraine Russia Ceasefire — Putin Agrees Holiday Truce, 3,404 Prisoners to Go Home"
+title: "Russia Ukraine Christmas Ceasefire Today: 48-Hour Truce Now in Force, US Monitoring Latest"
 category: "World News"
-date: 2026-12-12
+date: 2026-12-24
 image: "/uploads/ukraine-russia-holiday-ceasefire-prisoner-swap.svg"
-description: "Russia and Ukraine have agreed to holiday ceasefires over New Year and Orthodox Christmas, with the largest prisoner exchange of the war sending 3,404 people home."
-seo_title: "Ukraine Russia Ceasefire Today – Putin Holiday Truce, Prisoner Swap"
-seo_description: "Putin agrees to a Ukraine holiday ceasefire over New Year and Orthodox Christmas. Trump announces 3,404-prisoner exchange, the largest of the war so far."
+description: "Russia Ukraine Christmas ceasefire today: the 48-hour holiday truce is now in force and the US has launched a monitoring mechanism, Kyiv says. Latest update."
+seo_title: "Russia Ukraine Ceasefire Today Christmas Truce in Force Latest"
+seo_description: "The Russia Ukraine Christmas ceasefire has entered force for 48 hours, with US monitoring through European Command including Ukrainian and Russian representatives."
 keywords: "ukraine russia ceasefire, russia ukraine war latest news, putin ceasefire ukraine, ukraine holiday ceasefire, trump putin call, ukraine prisoner exchange, russia ukraine prisoner swap, zelenskyy trump call, ukraine war today, christmas ceasefire ukraine"
 most_searched: true
 ---
+
+## Latest Update: Christmas Ceasefire Now in Force
+
+**The Christmas ceasefire between Russia and Ukraine has now entered force**, and the United States has launched a monitoring mechanism for the truce, a senior Ukrainian official said today. Ukrainian peace negotiator David Arakhamia, a senior official in President Volodymyr Zelenskyy's ruling party, wrote on Telegram that the monitoring mechanism is housed within the **US European Command** and includes Ukrainian and Russian representatives, Reuters reported.
+
+The **48-hour ceasefire** is the first of three planned holiday-related pauses in fighting. It took effect at **2100 GMT on Wednesday**, and both sides pledged to observe it. Kremlin spokesman Dmitry Peskov said Russia will observe the holiday ceasefire, which will succeed if Kyiv also abides by it.
+
+This is a rare pause in a war that has brought years of strikes, displacement and loss to families on both sides. Whether the guns stay silent for the full 48 hours, and whether the later New Year and Orthodox Christmas pauses also hold, will now be watched closely by the US monitoring mechanism and by the whole world.
+
 **Russia and Ukraine have agreed to stop fighting over the holidays**, in the clearest pause in the war in months. Russian President **Vladimir Putin** has agreed to two short ceasefires, and both sides are preparing the **largest prisoner exchange of the war**, which will send **3,404 prisoners** home to their families.
 
 The breakthrough was announced by US President **Donald Trump** after separate phone calls with Putin and Ukrainian President **Volodymyr Zelenskyy**. Here is what was agreed, when the guns are meant to fall silent, and what still has to happen.
