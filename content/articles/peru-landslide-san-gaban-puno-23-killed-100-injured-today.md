@@ -1,81 +1,89 @@
 ---
-title: "Peru Landslide Today: 23 Killed, About 100 Injured in San Gaban"
+title: "Peru Landslide Latest: 54 Dead, 60 Missing in San Gaban, Puno"
 category: "World News"
-date: 2026-12-23
+date: 2026-12-24
 image: "/uploads/peru-landslide-san-gaban-puno-23-killed-100-injured-today.svg"
-description: "Peru landslide latest news today: at least 23 people killed and about 100 injured after a mudslide swept vehicles into a riverbed in San Gaban, Puno."
-seo_title: "Peru Landslide Today 23 Killed 100 Injured San Gaban Latest News"
-seo_description: "Peru breaking news: landslide in San Gaban Puno kills at least 23 including about five children, injures about 100 and sweeps vehicles into a riverbed."
-keywords: "peru landslide today, peru landslide latest news, san gaban landslide, puno landslide killed, peru mudslide today, peru breaking news today, landslide kills 23 peru, el nino peru floods, peru highway landslide, world news today, peru disaster latest update, andes landslide news"
+description: "Peru landslide latest news today: 54 confirmed dead and 60 missing after mud and rocks buried cars and buses in San Gaban, Puno, as rescue work continues."
+seo_title: "Peru Landslide Today 54 Dead 60 Missing San Gaban Puno Latest News"
+seo_description: "Peru breaking news: San Gaban landslide death toll rises to 54 confirmed dead with 60 missing in Puno. Buses buried, rescue continues amid heavy rain."
+keywords: "peru landslide today, peru landslide latest news, san gaban landslide, puno landslide 54 dead, peru landslide 60 missing, peru mudslide today, peru breaking news today, interoceanic highway landslide, el nino peru rain, peru disaster latest update, landslide buses buried peru, world news today"
 most_searched: true
 ---
 
-**At least 23 people have been killed and about 100 others injured after a landslide swept vehicles into a riverbed in San Gaban, in Peru's southern Puno department**, officials have confirmed in the latest update.
+**The Peru landslide death toll has risen to 54 confirmed dead, with 60 people still missing, after mud and rocks buried cars and buses in San Gaban, Puno.** Rescue work is still continuing today, and relatives are searching for news of their loved ones as heavy rain makes the work harder.
 
-The mudslide struck on Monday and swept away more than **200 metres (656 feet)** of a highway connecting Peru and Brazil across the Andes. A torrent of mud and rocks pushed several vehicles, including buses, into the riverbed below.
+The landslide struck on Monday night on the **Interoceanic Highway** in the San Gaban area. A powerful flow of mud and rock came down and buried vehicles on the road. Some vehicles were swept toward the river, turning an ordinary night journey into a disaster within moments.
 
-## What Happened in San Gaban?
+## Latest Death Toll: 54 Confirmed Dead, 60 Missing
 
-The landslide hit the **San Gaban** area of Puno in southeastern Peru after heavy rains. Peru's transport minister confirmed that **about five of the dead were children** and that about **100 people were injured**.
+Puno regional emergency chief **John Ccama** — whose first name is also reported as Jhon Ccama — said **54 deaths have been confirmed** and **60 people are missing**. This latest figure was reported by Arab News and Reuters, citing RPP and Canal N.
 
-Minister of Agrarian Development **Marco Vinelli Ruiz** told a news conference on Tuesday: "Unfortunately 23 people have lost their lives, and we are still searching for more people."
 
-That warning means the death toll could still rise. Rescue teams are searching the mud, the damaged highway and the riverbed for anyone still missing.
+Authorities had earlier said **23 people were dead, including 5 children**, so the toll could still change while 60 people remain missing.
 
-| Detail | Latest Update |
+## Injured Figures Are Not Yet Reconciled
+
+The number of injured people is **not yet reconciled**, and readers should treat the different figures with care. Earlier, authorities said **at least 100 injured people were taken to hospitals**. A regional bulletin, however, lists **60 injured**.
+
+Both figures come from official reporting at different stages of a fast-moving disaster, and they do not match. Until authorities publish one final, reconciled number, neither figure should be treated as the final injury count. What is clear is that many survivors needed hospital treatment after being pulled from buried and swept-away vehicles.
+
+| Detail | Latest Reported Update |
 |---|---|
-| Place | San Gaban, Puno department, southern Peru |
-| Killed | At least 23 people |
-| Children among dead | About five, officials said |
-| Injured | About 100 people |
-| Highway damage | More than 200 metres swept away |
-| Vehicles | Several pushed into a riverbed |
-| Search | Still continuing for more people |
+| Place | San Gaban, Puno, Peru |
+| Road | Interoceanic Highway |
+| When it struck | Monday night |
+| Confirmed dead | 54 |
+| Missing | 60 |
+| Earlier death count | 23, including 5 children |
+| Injured | At least 100 taken to hospitals in earlier reports; 60 in regional bulletin — not yet reconciled |
+| Vehicles | Cars and buses buried; some swept toward the river |
+| Rescue | Continuing, with rain complicating the work |
 
-## Survivors Smashed Bus Windows to Escape
+## How Big Was the Landslide?
 
-San Gaban mayor **Antonio Escopa** told local media that some survivors escaped by **smashing the windows of the buses** in which they were travelling. Others were swept away by the river current.
+Reports also differ on how much of the highway was affected. Some reports describe **about 200 metres of highway** being hit. The regional bulletin describes about **2 kilometres affected**. These are differing reports, not one confirmed measurement, so the exact size of the damaged stretch is still unclear.
 
-Those few seconds made the difference between life and death for people trapped inside vehicles as mud and rocks came down the mountainside. Families are now waiting at hospitals and rescue points for news of relatives who were travelling on the highway.
+Either way, this was no small rockfall. Mud and rock buried cars and buses, and the force of the slide pushed vehicles toward the river. When a highway is buried and broken in this way, rescue vehicles also struggle to reach the scene quickly, and every hour of delay matters for people trapped or missing.
 
-## Second Major Landslide in Two Weeks
+## Heavy Rain and El Nino
 
-Monday's landslide is the **second major landslide to hit Peru in two weeks**, following heavy rains that authorities have linked to the **El Nino** ocean warming phenomenon.
+The landslide followed **heavy rain linked to El Nino**. Reports describe the rain in this period as among the **strongest on record**. When mountain ground takes in huge amounts of rainwater, it becomes heavy and weak, and a whole slope can suddenly slide down onto a road below.
 
-Last week, heavy rains triggered a landslide in Peru's Andean region of **Huancavelica** that killed at least 25 people, including eight children, in the latest official count.
+That danger does not end with the first slide. Continuing rain can loosen more earth, bring down more rocks, and make the rescue area unsafe. This is why the ongoing rain is complicating rescue work in San Gaban today, and why teams must work carefully even while families wait for faster answers.
 
-Much of Peru, including the arid northern coast, has been battered by intense El Nino conditions, which have led to heavy flooding and unusually high temperatures. Authorities have declared a **nationwide state of emergency**.
+## Second Deadly Landslide in Days
 
-The United Nations World Meteorological Organization has said El Nino is expected to persist well into next year, raising the prospect of worsening droughts, floods and extreme heat across the globe. Peru's Finance Minister **Elmer Cuba** has warned the economic impact of El Nino could reach up to **1.5 percent of GDP** next year.
+This disaster came only **five days after another deadly landslide in Huancavelica**, which killed **25 people, including 10 children**. Two such disasters in less than a week show the scale of the danger facing mountain communities and travellers during this period of extreme rain.
 
-## Why This Highway Matters
+## What Travellers Should Do in Heavy Rain
 
-The damaged road connects Peru and Brazil across the Andes. When more than 200 metres of such a highway are swept away, rescue vehicles, food, fuel and medical help all face delays, and mountain communities can be cut off.
-
-For travellers, the lesson is urgent and simple: during heavy rain in mountain areas, avoid landslide-prone highways, follow official road closures, and never try to cross mud, rocks or floodwater covering the road.
+- Avoid mountain highways during heavy rain where possible.
+- Follow official road closures and never drive around barriers.
+- Never try to cross mud, rocks or floodwater covering the road.
+- Turn back if rocks are falling or water is flowing across the road.
 
 ## Frequently Asked Questions
 
-### How many people were killed in the Peru landslide today?
+### How many people died in the Peru landslide?
 
-At least 23 people were killed in San Gaban, Puno department, and about 100 others were injured, officials confirmed. About five of the dead were children.
+Puno regional emergency chief John Ccama said 54 deaths have been confirmed, and 60 people are still missing, according to reports by Arab News and Reuters citing RPP and Canal N.
 
-### Where did the Peru landslide happen?
+### Where did the San Gaban landslide happen?
 
-It happened in San Gaban in Peru's southern Puno department, where a mudslide swept away more than 200 metres of the highway connecting Peru and Brazil across the Andes.
+It happened on Monday night on the Interoceanic Highway in San Gaban, Puno, where mud and rocks buried cars and buses and swept some vehicles toward the river.
 
-### How did some survivors escape?
+### How many people were injured?
 
-San Gaban mayor Antonio Escopa said some survivors escaped by smashing the windows of their buses, while others were swept away by the river current.
+The injured figure is not yet reconciled. Earlier authorities said at least 100 injured people were taken to hospitals, while a regional bulletin lists 60 injured.
 
-### Why are landslides happening in Peru?
+### What caused the landslide?
 
-Heavy rains linked to the El Nino ocean warming phenomenon have battered much of Peru, causing flooding and landslides. This was the second major landslide in the country in two weeks, and a nationwide state of emergency has been declared.
+It followed heavy rain linked to El Nino, described in reports as among the strongest on record. Continuing rain is also complicating the rescue work.
 
-### Could the death toll rise further?
+### Is rescue work still going on?
 
-Yes. Minister Marco Vinelli Ruiz said search teams are still looking for more people, so the toll of 23 could change as rescue work continues.
+Yes. Rescue work is continuing, relatives are searching for their loved ones, and 60 people are still reported missing, so the confirmed death toll could still change.
 
 ## Summary
 
-**A landslide in San Gaban, Puno, has killed at least 23 people, including about five children, and injured about 100 others after mud and rocks swept vehicles into a riverbed and destroyed more than 200 metres of the Peru-Brazil highway.** Survivors escaped by smashing bus windows, rescue teams are still searching, and officials link the disaster to heavy El Nino rains — the second major landslide in Peru in two weeks.
+**The San Gaban landslide in Puno, Peru, has now left 54 people confirmed dead and 60 missing after mud and rocks buried cars and buses on the Interoceanic Highway on Monday night and swept vehicles toward the river.** Earlier counts put the dead at 23, including 5 children, while injury figures of at least 100 and 60 remain unreconciled. Rescue teams keep working in heavy El Nino-linked rain, only five days after the Huancavelica landslide killed 25 people, including 10 children.
