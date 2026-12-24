@@ -1,22 +1,22 @@
 ---
-title: "Peru Landslide Latest: 54 Dead, 60 Missing in San Gaban, Puno"
+title: "Peru Landslide Latest: 61 Dead, 60 Missing in San Gaban, Puno"
 category: "World News"
 date: 2026-12-24
 image: "/uploads/peru-landslide-san-gaban-puno-23-killed-100-injured-today.svg"
-description: "Peru landslide latest news today: 54 confirmed dead and 60 missing after mud and rocks buried cars and buses in San Gaban, Puno, as rescue work continues."
-seo_title: "Peru Landslide Today 54 Dead 60 Missing San Gaban Puno Latest News"
-seo_description: "Peru breaking news: San Gaban landslide death toll rises to 54 confirmed dead with 60 missing in Puno. Buses buried, rescue continues amid heavy rain."
-keywords: "peru landslide today, peru landslide latest news, san gaban landslide, puno landslide 54 dead, peru landslide 60 missing, peru mudslide today, peru breaking news today, interoceanic highway landslide, el nino peru rain, peru disaster latest update, landslide buses buried peru, world news today"
+description: "Peru landslide latest news today: 61 confirmed dead and 60 missing after mud and rocks buried cars and buses in San Gaban, Puno, as rescue work continues."
+seo_title: "Peru Landslide Today 61 Dead 60 Missing San Gaban Puno Latest News"
+seo_description: "Peru breaking news: San Gaban landslide death toll rises to 61 confirmed dead with 60 missing in Puno. Buses buried, rescue continues amid heavy rain."
+keywords: "peru landslide today, peru landslide latest news, san gaban landslide, puno landslide 61 dead, peru landslide 60 missing, peru mudslide today, peru breaking news today, interoceanic highway landslide, el nino peru rain, peru disaster latest update, landslide buses buried peru, world news today"
 most_searched: true
 ---
 
-**The Peru landslide death toll has risen to 54 confirmed dead, with 60 people still missing, after mud and rocks buried cars and buses in San Gaban, Puno.** Rescue work is still continuing today, and relatives are searching for news of their loved ones as heavy rain makes the work harder.
+**The Peru landslide death toll has risen to 61 confirmed dead, with 60 people still missing, after mud and rocks buried cars and buses in San Gaban, Puno.** Rescue work is still continuing today, and relatives are searching for news of their loved ones as heavy rain makes the work harder.
 
 The landslide struck on Monday night on the **Interoceanic Highway** in the San Gaban area. A powerful flow of mud and rock came down and buried vehicles on the road. Some vehicles were swept toward the river, turning an ordinary night journey into a disaster within moments.
 
-## Latest Death Toll: 54 Confirmed Dead, 60 Missing
+## Latest Death Toll: 61 Confirmed Dead, 60 Missing
 
-Puno regional emergency chief **John Ccama** — whose first name is also reported as Jhon Ccama — said **54 deaths have been confirmed** and **60 people are missing**. This latest figure was reported by Arab News and Reuters, citing RPP and Canal N.
+Civil defence officials said in a report seen by AFP that **61 deaths have been confirmed** and **60 people are missing**. The previous toll was 54 confirmed dead, given by Puno regional emergency chief John Ccama and reported by Reuters and other outlets. Authorities have declared a state of emergency in the San Gaban district because of the danger from ongoing heavy rains, and more than 50 military personnel have been deployed to help the search, the defence ministry said. The disaster destroyed 19 homes and knocked out a two-kilometre stretch of highway about 1,400 kilometres southeast of Lima.
 
 
 Authorities had earlier said **23 people were dead, including 5 children**, so the toll could still change while 60 people remain missing.
@@ -32,7 +32,7 @@ Both figures come from official reporting at different stages of a fast-moving d
 | Place | San Gaban, Puno, Peru |
 | Road | Interoceanic Highway |
 | When it struck | Monday night |
-| Confirmed dead | 54 |
+| Confirmed dead | 61 (previous toll 54) |
 | Missing | 60 |
 | Earlier death count | 23, including 5 children |
 | Injured | At least 100 taken to hospitals in earlier reports; 60 in regional bulletin — not yet reconciled |
@@ -66,7 +66,7 @@ This disaster came only **five days after another deadly landslide in Huancaveli
 
 ### How many people died in the Peru landslide?
 
-Puno regional emergency chief John Ccama said 54 deaths have been confirmed, and 60 people are still missing, according to reports by Arab News and Reuters citing RPP and Canal N.
+Civil defence officials said 61 deaths have been confirmed and 60 people are still missing, in a report seen by AFP. The previous toll was 54.
 
 ### Where did the San Gaban landslide happen?
 
@@ -86,4 +86,4 @@ Yes. Rescue work is continuing, relatives are searching for their loved ones, an
 
 ## Summary
 
-**The San Gaban landslide in Puno, Peru, has now left 54 people confirmed dead and 60 missing after mud and rocks buried cars and buses on the Interoceanic Highway on Monday night and swept vehicles toward the river.** Earlier counts put the dead at 23, including 5 children, while injury figures of at least 100 and 60 remain unreconciled. Rescue teams keep working in heavy El Nino-linked rain, only five days after the Huancavelica landslide killed 25 people, including 10 children.
+**The San Gaban landslide in Puno, Peru, has now left 61 people confirmed dead and 60 missing after mud and rocks buried cars and buses on the Interoceanic Highway on Monday night and swept vehicles toward the river.** Earlier counts put the dead at 23, including 5 children, while injury figures of at least 100 and 60 remain unreconciled. Rescue teams keep working in heavy El Nino-linked rain, only five days after the Huancavelica landslide killed 25 people, including 10 children.
