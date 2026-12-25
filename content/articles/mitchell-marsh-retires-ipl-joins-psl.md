@@ -1,7 +1,7 @@
 ---
-title: "Mitchell Marsh Retires From IPL, Confirms PSL Move in Big Cricket Shock"
+title: "Mitchell Marsh PSL Move Latest: Why He Left IPL for Hyderabad Kingsmen, $8.47 Million Deal"
 category: "Sports"
-date: 2026-12-13
+date: 2026-12-25
 image: "/uploads/mitchell-marsh-retires-ipl-joins-psl.svg"
 description: "Mitchell Marsh retires from IPL and confirms he will play in the Pakistan Super League. Australia T20 captain leaves Lucknow Super Giants for family reasons and a shorter PSL season."
 seo_title: "Mitchell Marsh Retires From IPL, Joins PSL – Latest Update"
@@ -9,6 +9,15 @@ seo_description: "Mitchell Marsh IPL retirement confirmed: Australia T20 captain
 keywords: "mitchell marsh retires from ipl, mitchell marsh joins psl, mitchell marsh psl, mitchell marsh ipl retirement, australia captain mitchell marsh, lucknow super giants mitchell marsh, psl latest news, pakistan super league news, mitchell marsh news today, ipl vs psl"
 most_searched: true
 ---
+
+## Latest Update: Marsh Explains His PSL Decision
+
+**Mitchell Marsh says the Pakistan Super League's shorter schedule and more time with his family were key reasons he left the Indian Premier League for the PSL**, speaking publicly about the move for the first time on the Australian Cricketers' Association podcast.
+
+Marsh has signed a **three-year deal worth $8.47 million with Hyderabad Kingsmen**, averaging about $2.8 million per season and making him the **highest-paid player in PSL history**. He was Lucknow Super Giants' leading run-scorer last season and was due to earn about 30 million Indian rupees in the coming IPL season.
+
+"Commercially, it's an amazing opportunity for me and my family," Marsh said, adding that at 35, with a second child recently born, he wants more time at home while still aiming for World Cups and a possible Olympics with Australia. The eight-team PSL season begins on **March 18**, nine days before the IPL, as the two leagues compete directly for overseas stars. England's Liam Livingstone has also left the IPL for the PSL.
+
 **Mitchell Marsh retires from IPL** and will play in the **Pakistan Super League** instead. The Australia T20 captain has confirmed the shock decision today, leaving Lucknow Super Giants even though the franchise had retained him for the next season. For Pakistan cricket fans, this is huge news: one of the biggest power-hitters in world cricket is coming to the PSL.
 
 Marsh said the decision was made for family reasons. The IPL season is long, the PSL season is much shorter, and he wants more time at home with his wife and young daughters.

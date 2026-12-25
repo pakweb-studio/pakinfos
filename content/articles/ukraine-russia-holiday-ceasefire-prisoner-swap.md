@@ -1,7 +1,7 @@
 ---
-title: "Russia Ukraine Christmas Ceasefire Today: 48-Hour Truce Now in Force, US Monitoring Latest"
+title: "Russia Ukraine Christmas Ceasefire Today: Ukraine Says 101 Attacks, 4,033 Drones Despite Truce Latest"
 category: "World News"
-date: 2026-12-24
+date: 2026-12-25
 image: "/uploads/ukraine-russia-holiday-ceasefire-prisoner-swap.svg"
 description: "Russia Ukraine Christmas ceasefire today: the 48-hour holiday truce is now in force and the US has launched a monitoring mechanism, Kyiv says. Latest update."
 seo_title: "Russia Ukraine Ceasefire Today Christmas Truce in Force Latest"
@@ -9,6 +9,14 @@ seo_description: "The Russia Ukraine Christmas ceasefire has entered force for 4
 keywords: "ukraine russia ceasefire, russia ukraine war latest news, putin ceasefire ukraine, ukraine holiday ceasefire, trump putin call, ukraine prisoner exchange, russia ukraine prisoner swap, zelenskyy trump call, ukraine war today, christmas ceasefire ukraine"
 most_searched: true
 ---
+
+## Latest Update: Both Sides Accuse Each Other of Breaking the Truce
+
+**Ukraine says Russia launched 101 combat attacks and deployed 4,033 kamikaze drones in the past 24 hours despite the Christmas ceasefire**, Ukraine's General Staff reported today. It said Russian forces also shelled Ukrainian positions and settlements **665 times**, including nine attacks with multiple-launch rocket systems. The heaviest fighting was reported near Pokrovsk and Kostiantynivka, with 12 attacks in each sector.
+
+In Zaporizhzhia region, official Ivan Fedorov said **516 strikes hit 47 settlements** in the past day and **four people were injured**. Russia's defence ministry, in turn, accused Ukraine of **3,210 ceasefire violations** in 24 hours and said its own forces were strictly observing the truce. The Kremlin said the ceasefire was holding, while President Volodymyr Zelenskyy confirmed violations along parts of the front. **Neither side's figures could be independently verified.**
+
+The 48-hour Christmas pause is the first of three planned holiday ceasefires, with New Year and Orthodox Christmas pauses still to come. Whether those later pauses hold will now depend on whether the accusations stop or grow.
 
 ## Latest Update: Christmas Ceasefire Now in Force
 

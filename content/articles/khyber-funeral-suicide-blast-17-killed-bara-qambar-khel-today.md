@@ -1,7 +1,7 @@
 ---
-title: "Khyber Funeral Suicide Blast Today: 27 Killed, Over 50 Injured in Bara Latest News"
+title: "Khyber Funeral Suicide Blast Latest: 27 Killed, 12 Suspects Arrested, Rs 10 Million Package Announced"
 category: "Latest News"
-date: 2026-12-24
+date: 2026-12-25
 image: "/uploads/khyber-funeral-suicide-blast-17-killed-bara-qambar-khel-today.svg"
 description: "Khyber funeral suicide blast today latest update: at least 27 people killed and over 50 injured during funeral prayers in Qambar Khel, Bara. Emergency declared."
 seo_title: "Khyber Blast Today 27 Killed Funeral Prayers Bara Latest News"
@@ -9,6 +9,15 @@ seo_description: "A suicide blast during funeral prayers in Qambar Khel, Bara, K
 keywords: "khyber blast today, khyber funeral blast, bara suicide blast today, qambar khel blast, khyber pakhtunkhwa news today, pakistan breaking news today, suicide attack pakistan today, bara khyber latest news, funeral prayers blast pakistan, kp blast news today, dogra hospital bara, latest news pakistan today"
 most_searched: true
 ---
+
+## Latest Update: 12 Suspects Arrested, Financial Package Announced
+
+**Police have arrested 12 suspects, including two alleged facilitators, in connection with the Khyber funeral suicide blast**, District Police Officer Waqar Ahmed said today. A case has been registered with the Counter-Terrorism Department (CTD) in Khyber under murder, attempted murder, criminal conspiracy, explosives and anti-terrorism provisions.
+
+The DPO said **14 to 15 kilogrammes of explosive material** were used in the blast. The first information report says 21 people were killed, including three whose identities were not known, and 53 were severely injured, while the provincial government had earlier put the death toll at **27** with more than 50 injured. The different official counts have not yet been reconciled in one final list.
+
+Khyber Pakhtunkhwa Governor Faisal Karim Kundi announced a financial package today: **Rs 10 million for the family of each person killed, Rs 2.5 million for each seriously injured person, and Rs 500,000 to Rs 1 million for those with minor injuries**. He said initial investigation findings were being finalised and would be shared soon. The banned Tehreek-i-Taliban Pakistan has denied involvement in the attack.
+
 **At least 27 people have been killed and more than 50 others injured in a suicide blast during funeral prayers in Khyber district, Khyber Pakhtunkhwa**, officials said today in the latest update. The explosion tore through a gathering of mourners in the **Qambar Khel area of Bara tehsil**, turning a funeral into one of the deadliest attacks in the country in recent years.
 
 Adviser to the KP governor on information, Samar Haroon Bilour, confirmed the revised death toll of **27** after visiting a hospital in Peshawar. She said dozens of injured people were being treated at Hayatabad Medical Complex, Dogra Hospital in Bara and the Frontier Corps Hospital in Shah Kas. District Police Officer Waqar Ahmed said the blast happened while funeral prayer for a local resident was being offered, and police described it as a suicide attack.

@@ -1,7 +1,7 @@
 ---
-title: "Iran Says 3 Tankers Hit Mines in Strait of Hormuz Today, Oman Tanker Attack Leaves 2 Crew Missing"
+title: "Iran Says 14 Tankers Hit Mines Near Hormuz Today, US Says Claim Is False Latest"
 category: "World News"
-date: 2026-12-24
+date: 2026-12-25
 image: "/uploads/iran-says-three-tankers-hit-mines-hormuz-oman-attack-today.svg"
 description: "Iran says three oil tankers hit naval mines and caught fire in the Strait of Hormuz today, while a tanker off Oman was attacked, leaving two crew missing and three injured."
 seo_title: "Strait of Hormuz Tankers Hit Mines Today Iran Oman Attack Latest"
@@ -9,6 +9,15 @@ seo_description: "Iran says 3 tankers hit mines and caught fire in the Strait of
 keywords: "strait of hormuz today, iran news today, tankers hit mines hormuz, hormuz tanker attack today, oman tanker attack, mt al tarf tanker, oil tanker fire hormuz, iran us news today, hormuz strait closed, oil prices today, world breaking news today, iran revolutionary guards news"
 most_searched: true
 ---
+
+## Latest Update: Iran Raises Claim to 14, US Rejects It
+
+**Iran's army now says two more oil tankers hit sea mines and caught fire east of the Strait of Hormuz, bringing its claimed total to 14 incidents over two days.** The vessels were not named, and the claim has **not been independently verified**.
+
+The United States has rejected the reports. US Treasury Secretary Scott Bessent said Iran's Revolutionary Guards were lying about tankers hitting mines and that the waterway is open for all except the Guards. The Joint Maritime Information Center, which advises commercial shipping, also said Iran's mine claims had **not been confirmed by any official or national authorities**.
+
+Separately, India says the tanker **Al Tarf**, carrying 13 Indian crew members, was struck by a projectile near Shinas, Oman, leaving **three Indian nationals injured and two missing**, with Oman's coastguard searching. Eight Indians and one Bangladeshi were brought safely ashore. Readers should treat the figure of 14 as **Iran's claim**, denied by the US, until shipping authorities confirm individual vessels.
+
 **Iran says three oil tankers hit naval mines and caught fire in the Strait of Hormuz today**, in a fresh wave of incidents on one of the world's most important oil routes. On the same day, a separate tanker off the coast of Oman came under attack, leaving **two crew members missing and three injured**, India said.
 
 The two developments have again raised fears about shipping safety, oil supply and fuel prices in many countries, including Pakistan, which depends on imported oil and gas passing through this narrow waterway.
