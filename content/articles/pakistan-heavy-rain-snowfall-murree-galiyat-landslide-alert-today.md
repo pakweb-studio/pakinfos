@@ -1,66 +1,71 @@
 ---
-title: "Pakistan Weather Alert Today: Heavy Rain, Snowfall in Murree and Galiyat, Landslide Warning"
+title: "Pakistan Weather Alert Today: Heavy Rain and Snowfall December 25 to 27, Murree Snow, Landslide Warning"
 category: "Latest News"
-date: 2026-12-18
+date: 2026-12-25
 image: "/uploads/pakistan-heavy-rain-snowfall-murree-galiyat-landslide-alert-today.svg"
-description: "Pakistan weather alert today: heavy rain in Punjab and KP, snowfall in Murree and Galiyat, and a landslide and avalanche warning for mountain areas."
-seo_title: "Pakistan Weather Today – Heavy Rain, Murree Snowfall Alert Latest"
-seo_description: "Pakistan weather update today: PMD rain and snowfall forecast, Murree Galiyat snow alert, PDMA landslide warning, Lahore Rawalpindi rain latest news."
-keywords: "pakistan weather today, murree snowfall today, weather alert pakistan, rain in punjab today, lahore weather today, murree weather today, galiyat snowfall, pmd weather forecast, pdma alert rain snow, landslide warning pakistan, islamabad weather today, kp rain snowfall forecast"
+description: "Pakistan weather alert today: PMD forecasts heavy rain and snowfall from December 25 to 27, moderate to heavy snow in Murree, landslide and avalanche warning."
+seo_title: "Pakistan Weather Today Heavy Rain Snowfall Murree Alert Latest"
+seo_description: "PMD weather alert: rain and snowfall across upper Pakistan December 25 to 27, heavy snow in Murree and Galiyat, landslide warning. Latest forecast today."
+keywords: "pakistan weather today, murree snowfall today, weather alert pakistan, rain in punjab today, lahore weather today, murree weather today, galiyat snowfall, pmd weather forecast today, landslide warning pakistan, islamabad weather today, chakwal weather today, snowfall in pakistan latest"
 most_searched: true
 ---
-**A strong weather alert has been issued for Pakistan today**, as the Pakistan Meteorological Department (PMD) forecasts **heavy rain in Punjab and Khyber Pakhtunkhwa** and **snowfall in Murree and the Galiyat**, with a warning that landslides and avalanches could close mountain roads. The Punjab disaster authority, PDMA, has told all departments to stay alert and advised tourists to take special care.
+**A strong weather alert has been issued for Pakistan today**, as the Pakistan Meteorological Department (PMD) forecasts **widespread rain and snowfall in the upper parts of the country from December 25 to 27**, with **moderate to heavy snowfall in Murree** and a warning that landslides and avalanches could block mountain roads.
 
-A western disturbance is expected to enter Balochistan from Saturday and then grip the upper and central parts of the country from Sunday, staying over the upper regions until Tuesday. Daytime temperatures are likely to fall by **3 to 5 degrees Celsius**, followed by cold winds, and the temperature in Islamabad and Rawalpindi has already dropped to **zero degrees**, the coldest so far this winter.
+A strong western disturbance has entered the upper parts of the country and is expected to grip them today, bringing rain, thunderstorms, hailstorms in some areas and heavy snow over the hills. Day temperatures are likely to fall by **5 to 7 degrees Celsius** in most parts of the country, with cold winds making the weather feel even colder.
 
 ## Which Areas Will Get Rain and Snow?
 
-Rain with thunderstorms is expected in **Islamabad, the Potohar region, Lahore, Rawalpindi, Faisalabad, Gujranwala, Sialkot, Gujrat, Sheikhupura, Sahiwal, Okara, Jhang, Mianwali, Khushab, Bhakkar and Sargodha**, along with adjoining areas of Punjab, mainly on Sunday and Monday. **Murree and the Galiyat are likely to receive snowfall from Sunday to Tuesday.**
+In **Punjab and Islamabad**, rain with wind and thunderstorms, isolated heavy falls and hailstorms are expected in **Islamabad, Rawalpindi, Attock, Jhelum, Chakwal, Murree, Sialkot, Narowal, Gujrat and Gujranwala** until December 26. Rain is also expected in **Lahore, Faisalabad, Sargodha, Jhang, Sahiwal, Okara, Kasur, Mianwali, Khushab, Bhakkar, Mandi Bahauddin, Hafizabad and Sheikhupura** on December 25 and 26, while dust storms and gusty winds are likely in southern Punjab.
 
-In Khyber Pakhtunkhwa, rain and thunderstorms with snowfall over the hills are expected in **Dir, Chitral, Swat, Kohistan, Shangla, Battagram, Mansehra, Galiyat, Abbottabad, Buner, Malakand, Bajaur, Mohmand, Khyber, Orakzai, Kurram, Hangu and Waziristan** from Saturday night. Isolated **heavy rain or snowfall** is possible in Chitral, Dir, Swat, Bajaur, Malakand, Shangla, Buner, Battagram, Kohistan, Kurram, Orakzai, Mansehra and Abbottabad.
+**Murree and adjoining areas are likely to receive moderate to heavy snowfall from December 25 to 27**, so tourists travelling for the holidays should expect slippery roads and possible traffic jams.
 
-In Balochistan, rain with wind and thunderstorms, and snowfall over the hills, is expected in **Quetta, Qila Abdullah, Qila Saifullah, Chaman, Pishin, Ziarat, Zhob, Musakhel, Kalat, Harnai, Khuzdar, Mastung, Nushki, Chagai, Kech, Washuk, Sibi and other districts** from Saturday evening. Rain and snowfall are also expected in parts of **Gilgit-Baltistan and Kashmir**.
+In **Khyber Pakhtunkhwa**, rain, thunderstorms, isolated heavy falls and snowfall over the hills are expected in Dir, Chitral, Swat, Kohistan, Shangla, Battagram, Mansehra, Galiyat, Abbottabad, Buner, Malakand, Bajaur, Mohmand, Khyber, Peshawar, Charsadda, Nowshera, Mardan, Haripur, Swabi, Kohat, Orakzai, Kurram, Hangu, Waziristan, Karak, Bannu and Dera Ismail Khan until December 27, with occasional gaps.
 
-| Weather Alert at a Glance | Details |
+In **Azad Kashmir and Gilgit-Baltistan**, widespread rain and snowfall with scattered heavy falls are expected in Neelum Valley, Muzaffarabad, Rawalakot, Kotli, Hattian, Bagh, Haveli, Sudhanoti, Bhimber and Mirpur, and in Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar.
+
+In **Balochistan**, very cold weather will prevail in most parts, with rain and snowfall over the hills in Qila Abdullah, Qila Saifullah, Chaman, Pishin, Ziarat, Zhob and Musakhel. In **Sindh**, mainly cold and dry weather is likely to continue.
+
+| Area | Forecast |
 |---|---|
-| System | Western disturbance entering from Balochistan |
-| Rain areas | Punjab, Islamabad, KP, Balochistan |
-| Snowfall areas | Murree, Galiyat, Swat, Chitral, Naran, Kaghan, GB, Kashmir |
-| Main dangers | Landslides, avalanches, slippery roads, road closures |
-| Temperature | Daytime fall of 3 to 5 degrees, cold winds after |
+| Islamabad, Rawalpindi, Chakwal, Attock, Jhelum | Rain, thunderstorms, isolated hail until December 26 |
+| Murree and Galiyat | Moderate to heavy snowfall December 25 to 27 |
+| Lahore, Faisalabad, Sargodha | Rain on December 25 and 26 |
+| KP hills, Kashmir, Gilgit-Baltistan | Rain and heavy snowfall until December 27 |
+| Balochistan | Very cold, snow over northern hills |
+| Sindh | Cold and dry |
 
 ## Landslide and Avalanche Warning
 
-The Met Office has warned that **moderate to heavy rainfall and snowfall could trigger landslides and avalanches** in vulnerable mountain areas of upper Khyber Pakhtunkhwa, Gilgit-Baltistan, Murree, the Galiyat and Kashmir, potentially disrupting traffic and forcing road closures.
+The PMD has cautioned that moderate to heavy rainfall and snowfall may cause **slippery conditions, road blockages, landslides and avalanches** in vulnerable areas of Kashmir including Neelum Valley, Hattian, Bagh, Haveli and Rawalakot; upper Khyber Pakhtunkhwa including Dir, Chitral, Swat, Kohistan, Shangla, Naran, Kaghan, Buner, Battagram, Mansehra, Haripur and Abbottabad; Gilgit-Baltistan; and Murree and Galiyat from December 25 to 27.
 
-Snowfall could make roads **slippery** in Murree, the Galiyat, Naran, Kaghan, Dir, Swat, Kalam, Chitral, Kohistan, Shangla, Mansehra, Abbottabad, Astore, Hunza, Skardu, the Neelum and Jhelum valleys, Bagh, Rawalakot and Haveli, especially from Sunday night to Tuesday morning. Tourists planning trips to these places should check the latest weather and road conditions before leaving, keep their vehicles mechanically fit, and avoid unnecessary travel during heavy snow.
+The danger is real. In Gilgit-Baltistan, a landslide hit a goods truck on Baltistan Road near Skardu, sending it into the Indus River and killing its driver and conductor, while heavy snow suspended traffic between Pakistan and China on the Karakoram Highway. Upper areas of Astore and Ghizer received up to two feet of snow, cutting off several valleys.
 
-## PDMA Alert and Emergency Preparations
+## Advice for Tourists and Travellers
 
-The PDMA Punjab has issued an alert and directed commissioners, deputy commissioners and all relevant departments to remain vigilant and complete advance preparations. Emergency response teams, including **Rescue 1122**, have been asked to remain on standby. Citizens can contact the PDMA helpline **1129** in case of an emergency.
-
-In Murree, the district administration has already sprinkled salt on highways to prevent slippery conditions after snowfall, and officials have visited areas including Lower Topa, Jhika Gali, Kaldana, Barian and Kali Mati to review arrangements. Tourists have been advised to check weather conditions before travelling to Murree.
-
-## Fog and Cold After the Rain
-
-The PMD says foggy conditions are likely to reduce during the wet spell, which is good news for motorways and flights. But after the system passes, **fog could return with greater intensity** on cold, clear nights, so drivers should remain careful in the days after the rain. Farmers have also been advised to plan fieldwork keeping the forecast in mind.
-
-The rain is also expected to improve air quality in big cities like Lahore, where smog has been a serious problem this winter. Cleaner air after rain, however, may only last a short time if fog and pollution return together.
+- **Avoid unnecessary travel** to Murree, Galiyat, Swat, Naran, Kaghan and other hill stations during the spell.
+- Check road conditions before leaving, keep fuel full, and carry warm clothes, water and food.
+- Drive slowly on wet and snowy roads, keep distance from other vehicles, and do not stop under steep slopes where rocks can fall.
+- Farmers should protect crops and animals from hailstorms and cold winds where possible.
+- The wet spell is likely to reduce fog in the plains for a short time, but cold winds will follow.
 
 ## Frequently Asked Questions
 
-### When will rain and snowfall start in Pakistan?
-The western disturbance enters Balochistan from Saturday, spreads to upper and central Pakistan from Sunday, and may persist over upper areas until Tuesday.
+### Will it rain in Lahore and Islamabad today?
 
-### Will Murree and Galiyat get snowfall?
-Yes. The PMD says Murree and the Galiyat are likely to receive snowfall from Sunday to Tuesday, and roads there could become slippery.
+Yes. The PMD expects rain with thunderstorms in Islamabad and Rawalpindi until December 26, and rain in Lahore on December 25 and 26.
 
-### Which cities will get rain?
-Islamabad, Lahore, Rawalpindi, Faisalabad, Gujranwala, Sialkot and many other Punjab cities, along with large parts of KP and Balochistan, are expected to receive rain with thunderstorms.
+### Will Murree receive snowfall?
 
-### What should tourists do?
-Check weather and road updates before travelling, keep vehicles fit, carry warm clothes and fuel, avoid night driving in snow, and contact PDMA helpline 1129 in an emergency.
+Yes. Moderate to heavy snowfall is expected in Murree and adjoining areas from December 25 to 27. Tourists should expect slippery roads and possible closures.
+
+### Is Chakwal included in the rain forecast?
+
+Yes. Chakwal is among the Punjab districts where rain with wind, thunderstorms and isolated hailstorms are expected until December 26.
+
+### How long will this weather spell last?
+
+The western disturbance is expected to affect upper Pakistan from December 25 to 27, after which temperatures are likely to drop further with cold winds.
 
 ## Summary
 
-Pakistan faces a strong spell of rain and snowfall as a western disturbance moves across the country. Heavy rain is expected in Punjab and KP, snowfall in Murree, the Galiyat, Swat, Chitral, Naran, Kaghan, Gilgit-Baltistan and Kashmir, and the PMD has warned of landslides, avalanches, slippery roads and possible road closures. The PDMA has put departments and Rescue 1122 on alert and advised tourists to take care. Temperatures will fall further, and fog may return strongly after the rain, so everyone should plan travel carefully in the coming days.
+The PMD has forecast widespread rain and snowfall across upper Pakistan from December 25 to 27, with moderate to heavy snow in Murree and Galiyat, rain in Islamabad, Chakwal, Lahore and other Punjab cities, and landslide and avalanche warnings for mountain areas. Day temperatures may fall by 5 to 7 degrees. Travellers should avoid unnecessary journeys to hill areas and check road conditions before leaving.
