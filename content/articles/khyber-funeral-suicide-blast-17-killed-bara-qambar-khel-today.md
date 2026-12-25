@@ -36,6 +36,12 @@ In the first hours after a major blast, official numbers change as hospitals con
 
 This means the **final figures will only be confirmed by police and hospitals** once identification is complete. Readers should follow official updates and avoid sharing unconfirmed numbers on social media. The Pakistani Taliban denied involvement in the blast in a statement, while KP police attributed the attack to **Fitna al-Khawarij**, the term the state uses for terrorists belonging to the banned Tehreek-i-Taliban Pakistan.
 
+## Second Attack on Fateha Gathering in Orakzai
+
+The same day, a separate attack targeted a gathering held for offering Fateha in the **Dabori area of Upper Orakzai**. Police said **one person died and eight others were injured**, and the injured were shifted to Dabori Hospital. Some local reports put the injured count higher, so the final figure will only be confirmed by police and hospitals.
+
+Officials condemned the targeting of religious gatherings at two different locations on the same day, the funeral in Bara and the Fateha gathering in Upper Orakzai, calling it a reflection of the brutality of terrorist elements.
+
 ## Police Search Operation Launched
 
 The Central Police Office said police personnel and officials from other relevant agencies reached the site, the bomb disposal squad was present, and authorities were examining the explosive material to determine the exact nature of the blast. Police said a **search operation has been initiated** in the area. The police statement called attacking people while they were performing religious rites an inhumane act and said the terrorists were targeting civilians.
