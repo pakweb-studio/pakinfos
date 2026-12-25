@@ -1,15 +1,15 @@
 ---
-title: "25 December Holiday in Pakistan Tomorrow: Schools, Offices Closed for Quaid-e-Azam Day Latest"
+title: "25 December Holiday in Pakistan Today: Schools, Offices Closed for Quaid-e-Azam Day Latest"
 category: "Education & Results"
-date: 2026-12-24
+date: 2026-12-25
 image: "/uploads/december-25-holiday-pakistan-schools-offices-closed-quaid-day-latest.svg"
-description: "25 December holiday in Pakistan tomorrow: public holiday for Quaid-e-Azam Day and Christmas, schools and offices closed, three-day weekend for five-day week. Latest update."
+description: "25 December holiday in Pakistan today: public holiday for Quaid-e-Azam Day and Christmas, schools and offices closed, three-day weekend for five-day week. Latest update."
 seo_title: "25 December Holiday Pakistan Schools Offices Closed Latest"
-seo_description: "Tomorrow, Friday December 25, is a public holiday in Pakistan for Quaid-e-Azam Day and Christmas. Schools, colleges, offices and banks closed. Check who gets three days off."
+seo_description: "Today, Friday December 25, is a public holiday in Pakistan for Quaid-e-Azam Day and Christmas. Schools, colleges, offices and banks closed. Check who gets three days off."
 keywords: "25 december holiday pakistan, december 25 holiday, quaid e azam day holiday, pakistan public holiday tomorrow, schools closed december 25, christmas holiday pakistan, 25 december chutti, pakistan holidays latest, winter vacations schools, quaid day latest news"
 most_searched: true
 ---
-**Tomorrow, Friday December 25, is a public holiday across Pakistan for Quaid-e-Azam Day and Christmas**, and schools, colleges, government offices and banks will remain closed. The federal government's official holiday list names December 25 as a nationwide public holiday, so students and employees get a day off, and those on a five-day week get a **three-day weekend** from Friday to Sunday.
+**Today, Friday December 25, is a public holiday across Pakistan for Quaid-e-Azam Day and Christmas**, and schools, colleges, government offices and banks will remain closed. The federal government's official holiday list names December 25 as a nationwide public holiday, so students and employees get a day off, and those on a five-day week get a **three-day weekend** from Friday to Sunday.
 
 This December 25 is extra special: it marks the **150th birth anniversary of Quaid-e-Azam Muhammad Ali Jinnah**, the founder of Pakistan. The main ceremony will be held at Mazar-e-Quaid in Karachi, with celebrations across the country and abroad, and programmes have been arranged in schools, colleges and universities to familiarise young generations with Jinnah's vision and role in the Pakistan Movement.
 
@@ -30,7 +30,7 @@ Most students are already on winter break, so the December 25 holiday falls insi
 
 Students should always confirm their own school, college or university notice, because vacation dates differ by province and institution. A school notification does not automatically apply to colleges, TEVTA institutes or universities unless the issuing authority says so. If your examination or practical falls during the break, follow the board or university schedule.
 
-## What Will Be Closed Tomorrow?
+## What Is Closed Today?
 
 - **Government offices:** Federal and provincial offices closed for the public holiday.
 - **Schools and colleges:** Closed; most are already on winter vacations.
@@ -68,4 +68,4 @@ It marks the 150th birth anniversary of Quaid-e-Azam Muhammad Ali Jinnah, with a
 
 ## Summary
 
-Tomorrow, Friday December 25, is a public holiday in Pakistan for Quaid-e-Azam Day and Christmas. Schools, colleges, government offices and banks will stay closed, five-day week employees get a three-day weekend, and December 26 is an extra holiday for the Christian community only. The day also marks the 150th birth anniversary of Quaid-e-Azam Muhammad Ali Jinnah, with the main ceremony at Mazar-e-Quaid in Karachi.
+Today, Friday December 25, is a public holiday in Pakistan for Quaid-e-Azam Day and Christmas. Schools, colleges, government offices and banks will stay closed, five-day week employees get a three-day weekend, and December 26 is an extra holiday for the Christian community only. The day also marks the 150th birth anniversary of Quaid-e-Azam Muhammad Ali Jinnah, with the main ceremony at Mazar-e-Quaid in Karachi.
