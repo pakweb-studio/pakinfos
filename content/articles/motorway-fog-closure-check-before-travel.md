@@ -1,7 +1,7 @@
 ---
-title: "Motorway Fog Closure Today — How to Check Before Travel and Stay Safe"
+title: "Motorway Closed Today Latest: M-4 Shut, Heavy Vehicles Barred on M-2 Due to Dense Fog"
 category: "How-To Guides"
-date: 2026-12-12
+date: 2026-12-25
 image: "/uploads/motorway-fog-closure-check-before-travel.svg"
 description: "Dense fog closes motorways at night in winter. How to check motorway status today, call 130, best safe travel time, and fog driving safety tips."
 seo_title: "Motorway Fog Closure Today – Check Status Before Travel"
@@ -9,6 +9,15 @@ seo_description: "Check motorway fog closure before travel: call Motorway Police
 keywords: "motorway fog closure, motorway closed today, fog in punjab, motorway police helpline 130, smog motorway pakistan, travel advisory fog, lahore motorway fog"
 most_searched: true
 ---
+
+## Latest Update Tonight: M-4 Closed, M-2 Heavy Traffic Barred
+
+**Dense fog has closed the M-4 motorway section between Pindi Bhattian and Faisalabad tonight, and heavy vehicles have been barred from entering the M-2 from Islamabad to Kot Momin towards Lahore**, motorway officials said this evening. Central Region Motorways spokesperson **Syed Imran Ahmed** said the closures were made to protect the lives and property of commuters amid poor visibility.
+
+Earlier today, dense fog forced closures across Punjab: the **M-2 from Lahore to Islamabad, M-3 from Faizpur to Rajana, M-11 from Lahore Main Toll Plaza to Sambrial, the Lahore Eastern Bypass, M-4 from Pindi Bhattian to Sher Shah and M-5 from Sher Shah to Jalalpur** were closed at different times, while visibility on the National Highway near **Lahore, Manga Mandi, Pattoki, Okara and Sahiwal dropped to between zero and 20 metres**. Some sections reopened during the day as visibility improved, but fog has closed routes again after dark.
+
+Motorway Police advise avoiding unnecessary travel tonight and preferring **10 in the morning to 6 in the evening** for essential journeys. For the latest position on your exact route, call the Motorway Police helpline **130** before leaving, because closures can change within an hour.
+
 **Motorway fog closure** is the biggest travel worry in Punjab winters. Dense fog can reduce visibility to almost zero at night, forcing the Motorway Police to close sections of the M-2, M-3, M-4 and other routes until the morning. Leaving home without checking can mean hours stuck at a closed interchange.
 
 This guide shows how to **check motorway status today** before you travel, the safest time to drive, and the safety rules that protect you in fog.
