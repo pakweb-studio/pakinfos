@@ -1,27 +1,27 @@
 ---
 title: "Petrol Price in Pakistan Today — Petrol and Diesel Rate Per Litre"
 category: "Rates & Prices"
-date: 2026-12-25
+date: 2026-12-26
 image: "/uploads/petrol-price-in-pakistan-today.svg"
-description: "Petrol price in Pakistan today: petrol is Rs 305 per litre, up Rs 2, and high-speed diesel is unchanged at Rs 314 per litre until December 28. Latest OGRA rates."
+description: "Petrol price in Pakistan today: petrol is unchanged at Rs 305 per litre and high-speed diesel is unchanged at Rs 314 per litre. Latest OGRA rates."
 seo_title: "Petrol Price in Pakistan Today – Petrol & Diesel Rate"
-seo_description: "Petrol price in Pakistan today is Rs 305 per litre and diesel Rs 314 per litre until December 28. Check latest OGRA fuel rates and fuel-saving tips."
+seo_description: "Petrol price in Pakistan today is Rs 305 per litre and diesel Rs 314 per litre, both unchanged today. Check latest OGRA fuel rates and fuel-saving tips."
 keywords: "petrol price in pakistan today, petrol price today, diesel price in pakistan today, fuel price in pakistan, ogra petrol price today, petrol rate today pakistan, petrol 305 diesel 314, fuel rates pakistan latest, petrol price per litre, diesel rate today"
 most_searched: true
 ---
 
-The **petrol price in Pakistan today is Rs 305 per litre**, up Rs 2 in the latest government announcement, while **high-speed diesel remains unchanged at Rs 314 per litre**. The Oil and Gas Regulatory Authority (OGRA) issued the notification, and the new rates apply from today until **December 28**, covering the public holiday and the weekend.
+The **petrol price in Pakistan today is unchanged at Rs 305 per litre**, while **high-speed diesel also remains unchanged at Rs 314 per litre**. The Oil and Gas Regulatory Authority (OGRA) notification covers the public holiday and the weekend, so there is no fresh revision today and these rates stay in place until the next revision after the weekend.
 
-This is the third increase in petrol in as many days. Petrol was Rs 301 per litre at the start of the week, then rose to Rs 302, then Rs 303, and now **Rs 305 per litre**. Diesel rose by Re 1 to Rs 314 earlier and has been kept unchanged this time, which gives some relief to transport operators, farmers and generator users.
+In the latest announcement, petrol had risen by Rs 2 to **Rs 305 per litre** after earlier increases from Rs 301 to Rs 302 and then Rs 303 per litre. Diesel had risen by Re 1 to Rs 314 earlier and has been kept unchanged, which gives some relief to transport operators, farmers and generator users.
 
 ## Petrol and Diesel Price Today
 
 | Fuel | Price per litre | Change |
 |---|---|---|
-| Petrol (super) | Rs 305 | Up Rs 2 in the latest announcement |
+| Petrol (super) | Rs 305 | Unchanged today; up Rs 2 in the latest announcement |
 | High-speed diesel | Rs 314 | Unchanged |
 
-These are the government-announced rates that petrol pumps across Pakistan are supposed to charge until December 28, when the next revision is expected. Small differences can appear at some pumps because of local charges, so always check the rate board and the meter before filling your tank.
+These are the government-announced rates that petrol pumps across Pakistan are supposed to charge until the next revision after the weekend. Small differences can appear at some pumps because of local charges, so always check the rate board and the meter before filling your tank.
 
 ## Why Are Petrol Prices Changing Every Day?
 
@@ -69,7 +69,7 @@ When diesel stays unchanged, transporters have less reason to raise fares, and t
 
 ### What is the petrol price in Pakistan today?
 
-Petrol is Rs 305 per litre, up Rs 2 in the latest OGRA announcement. The rate applies from today until December 28.
+Petrol is unchanged at Rs 305 per litre today. It had risen by Rs 2 in the latest OGRA announcement, and the rate stays in place until the next revision after the weekend.
 
 ### What is the diesel price today?
 
@@ -77,7 +77,7 @@ High-speed diesel is Rs 314 per litre, unchanged in the latest announcement.
 
 ### How long will the new petrol and diesel rates apply?
 
-OGRA said the revised prices remain in effect until December 28, covering the public holiday and weekend, after which the next revision is expected.
+OGRA said the revised prices remain in effect through the public holiday and weekend, after which the next revision is expected.
 
 ### Why is the rate at my local pump slightly different?
 
@@ -85,4 +85,4 @@ The announced price is the main rate, but small local charges can create a tiny 
 
 ## Summary
 
-The petrol price in Pakistan today is Rs 305 per litre, up Rs 2, while high-speed diesel remains unchanged at Rs 314 per litre until December 28, according to OGRA. Petrol has risen for the third day in a row as international oil prices move sharply. Always confirm the rate from official announcements, check the pump meter, and use simple driving habits to save fuel and money.
+The petrol price in Pakistan today is unchanged at Rs 305 per litre, while high-speed diesel also remains unchanged at Rs 314 per litre, according to OGRA. Petrol had risen by Rs 2 in the latest announcement as international oil prices move sharply. Always confirm the rate from official announcements, check the pump meter, and use simple driving habits to save fuel and money.

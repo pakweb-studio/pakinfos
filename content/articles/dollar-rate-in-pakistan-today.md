@@ -1,15 +1,15 @@
 ---
 title: "Dollar Rate in Pakistan Today — USD to PKR Rate"
 category: "Rates & Prices"
-date: 2026-12-25
+date: 2026-12-26
 image: "/uploads/dollar-rate-in-pakistan-today.svg"
-description: "Dollar rate in Pakistan today: 1 USD is about Rs 276.11 in the interbank market at the latest closing rate, unchanged because of the public holiday. See open market buying and selling rates."
+description: "Dollar rate in Pakistan today: 1 USD is about Rs 276.11 in the interbank market at the latest closing rate, unchanged over the weekend. See open market buying and selling rates."
 seo_title: "Dollar Rate in Pakistan Today – USD to PKR"
-seo_description: "Dollar rate in Pakistan today: interbank about Rs 276.11 at the latest closing rate, unchanged because of the public holiday, open market buying about Rs 277.05 and selling about Rs 278.95 per USD."
+seo_description: "Dollar rate in Pakistan today: interbank about Rs 276.11 at the latest closing rate, unchanged over the weekend, open market buying about Rs 277.05 and selling about Rs 278.95 per USD."
 keywords: "dollar rate in pakistan today, usd to pkr, dollar price in pakistan, usd pkr rate today, dollar to pakistani rupees, open market dollar rate, interbank dollar rate, currency rate pakistan, dollar rate today"
 most_searched: true
 ---
-The **dollar rate in Pakistan today is about Rs 276.11 per US dollar** in the interbank market at the latest interbank closing rate. The interbank market is closed today because of the public holiday, so the latest closing rate remains in place; the rupee had gained about one paisa in the latest session. In the open market, dealers are buying dollars at about **Rs 277.05** and selling at about **Rs 278.95**.
+The **dollar rate in Pakistan today is about Rs 276.11 per US dollar** in the interbank market at the latest interbank closing rate. The interbank market is closed today for the weekend, so the latest closing rate remains in place; the rupee had gained about one paisa in the latest session. In the open market, dealers are buying dollars at about **Rs 277.05** and selling at about **Rs 278.95**, unchanged from the latest reported rates.
 
 There are always two dollar rates in Pakistan, and they are not the same. This page explains both rates, why they differ, and how to get a fair rate when you exchange money.
 
@@ -17,7 +17,7 @@ There are always two dollar rates in Pakistan, and they are not the same. This p
 
 | Market | 1 USD Rate |
 | --- | --- |
-| Interbank rate | About Rs 276.11 at the latest closing rate (unchanged today because of the public holiday) |
+| Interbank rate | About Rs 276.11 at the latest closing rate (unchanged today because the interbank market is closed for the weekend) |
 | Open market buying rate | About Rs 277.05 |
 | Open market selling rate | About Rs 278.95 |
 
@@ -48,7 +48,7 @@ The **open market rate** is the rate at currency exchange shops. It is normally 
 
 ### What is 1 dollar in Pakistani rupees today?
 
-Today, 1 US dollar is about Rs 276.11 in the interbank market at the latest closing rate, unchanged because of the public holiday after the rupee gained about one paisa in the latest session, and about Rs 278.95 when buying from the open market.
+Today, 1 US dollar is about Rs 276.11 in the interbank market at the latest closing rate, unchanged over the weekend after the rupee gained about one paisa in the latest session, and about Rs 278.95 when buying from the open market.
 
 ### Why is the Google dollar rate lower than the shop rate?
 
@@ -64,4 +64,4 @@ The interbank market is closed on weekends, so the official rate stays at Friday
 
 ## Summary
 
-The dollar rate in Pakistan today is about Rs 276.11 in the interbank market at the latest closing rate, unchanged because of the public holiday, with open market buying near Rs 277.05 and selling near Rs 278.95. Always confirm the live rate at a licensed exchange company before exchanging money.
+The dollar rate in Pakistan today is about Rs 276.11 in the interbank market at the latest closing rate, unchanged over the weekend, with open market buying near Rs 277.05 and selling near Rs 278.95. Always confirm the live rate at a licensed exchange company before exchanging money.
