@@ -1,64 +1,67 @@
 ---
-title: "Orakzai Drone Attack Today: Constable and Two Labourers Wounded at Police Post"
+title: "Orakzai Drone Attack Today: Constable Martyred, Two Labourers Wounded, Woman Killed in Kohat"
 category: "Latest News"
 date: 2026-12-26
 image: "/uploads/orakzai-drone-attack-police-post-three-wounded-constable-today.svg"
-description: "Orakzai news today: a militant drone attack on a police post in Lower Orakzai wounded a constable and two labourers, police say, as a search operation continues."
-seo_title: "Orakzai Drone Attack Police Post Three Wounded Latest News Today"
-seo_description: "Orakzai drone attack latest: constable and two labourers wounded after explosive device dropped from drone at Garaj Chapri Feroz Khel police post, police say."
-keywords: "orakzai drone attack today, orakzai police post attack, drone attack khyber pakhtunkhwa today, pakistan drone attack latest news, orakzai news today, police constable wounded orakzai, kp terror attack today, pakistan breaking news today, feroz khel police post, latest news pakistan"
+description: "Orakzai drone attack latest news today: constable Nabeerullah martyred and two labourers wounded at police post, while a woman was killed in a separate Kohat drone attack, police say."
+seo_title: "Orakzai Drone Attack Constable Martyred Kohat Woman Killed Latest News"
+seo_description: "Pakistan drone attack latest: constable martyred in Orakzai police post drone attack, two labourers wounded, woman killed in separate Kohat quadcopter attack, police say."
+keywords: "orakzai drone attack today, constable martyred orakzai, kohat drone attack woman killed, drone attack khyber pakhtunkhwa today, pakistan drone attack latest news, orakzai news today, police constable killed drone attack, kp terror attack today, pakistan breaking news today, latest news pakistan"
 most_searched: true
 ---
 
-**A constable and two labourers were wounded in a militant drone attack on a police post in Orakzai district today**, police said in the latest update from Khyber Pakhtunkhwa. The injured were shifted for treatment and a search operation was launched in the area after the attack.
+**A police constable was martyred and two labourers were wounded in a militant drone attack on a police post in Orakzai district today, while a woman was killed in a separate drone attack in Kohat**, police said in the latest update from Khyber Pakhtunkhwa.
 
-The attack took place at around **10:15 AM** at the **Garaj Chapri Feroz Khel police post** in the Lower Orakzai subdivision, near Banda Jat village close to Pakistan's border with Afghanistan. District police spokesperson **Muhammad Musa** said militants dropped an explosive device from a drone onto the post.
+Constable **Nabeerullah**, who was serving with the Elite Force, succumbed to his injuries during treatment in Peshawar, district police spokesperson **Muhammad Musa** said. The two wounded labourers, **Muhammad Ali** and **Muhammad Islam**, are undergoing treatment.
 
-## Who Was Wounded in the Orakzai Attack?
+## What Happened in Orakzai?
 
-Police identified the wounded as constable **Nabeerullah** and two labourers, **Muhammad Ali Afridi** and **Muhammad Islam Afridi**. Reports differed on the first hospital they were taken to, with police saying the injured were shifted for treatment in Peshawar, while other reports said Dogra Hospital in Khyber district. Their condition was not immediately confirmed in the latest reports.
+The attack took place at around **10:15 AM** at the **Garaj Chapri Feroz Khel police post** in the Lower Orakzai subdivision, near Banda Jat village close to Pakistan's border with Afghanistan. Police said militants dropped an explosive device from a quadcopter drone onto the post, wounding the constable and the two labourers.
+
+All three were rushed to hospital, where the constable later succumbed to his injuries. Local reports said the same checkpoint area had been targeted before, and police tightened security around the post after today's attack.
 
 | Detail | Latest information |
 |---|---|
 | Place | Garaj Chapri Feroz Khel police post, Lower Orakzai |
 | Time | Around 10:15 AM today |
-| Attack type | Explosive device dropped from a drone, police say |
-| Wounded | One constable and two labourers |
-| Responsibility | No group immediately claimed the attack |
-| Police action | Search operation launched, security tightened |
+| Attack type | Explosive device dropped from a quadcopter drone, police say |
+| Martyred | Constable Nabeerullah, Elite Force |
+| Wounded | Two labourers, Muhammad Ali and Muhammad Islam |
+| Separate attack | Woman killed in Kohat drone attack on a house |
+| Responsibility | No group immediately claimed the attacks |
+
+## Woman Killed in Separate Kohat Drone Attack
+
+In a separate incident today, unidentified militants targeted a house with a quadcopter drone in **Kohat district**, critically injuring a woman, police said. She succumbed to her injuries while undergoing treatment in hospital. Her name was not immediately released in the reports.
+
+The two attacks on the same day show how small commercial quadcopter drones are being used to drop explosives on police posts and homes in parts of Khyber Pakhtunkhwa. Such attacks can be carried out from a distance and are difficult to stop without early warning and air surveillance around exposed positions.
 
 ## Who Is Suspected?
 
-No group immediately claimed responsibility for today's drone attack. Police spokesperson Muhammad Musa said the banned **Tehreek-e-Taliban Pakistan (TTP)** was suspected of carrying it out. Local reports said the same checkpoint area had been targeted before, and police have tightened security around the post while gathering further details.
+No group immediately claimed responsibility for today's drone attacks. Police spokesperson Muhammad Musa said the banned **Tehreek-e-Taliban Pakistan (TTP)** was suspected of carrying out the Orakzai attack. Pakistani police have said militants use commercially acquired quadcopter drones to drop bombs on security forces in Khyber Pakhtunkhwa.
 
-Drone attacks using small quadcopters to drop explosives have become a growing threat for police posts and security positions in parts of Khyber Pakhtunkhwa. Such attacks can be carried out from a distance and are difficult to stop without early warning, barriers and air surveillance around exposed posts.
+A search operation was launched after the Orakzai attack and security was tightened in the surrounding area. Investigators are examining how the drone reached the post, where it was launched from, and whether the attackers had local support.
 
-## Search Operation in the Area
-
-Police said a search operation was launched after the attack and security was tightened in the surrounding area. Investigators are examining how the drone reached the post, where it was launched from, and whether the attackers had local support.
-
-The attack comes amid a surge in militant violence in Khyber Pakhtunkhwa districts bordering Afghanistan, where police personnel have repeatedly been targeted in shootings, bombings and drone strikes. Residents near border areas have faced repeated security operations as police and security forces try to stop attacks on check posts and patrols.
-
-Officials have not yet released a final statement on the condition of the three wounded men. More details are expected after the search operation and medical reports are completed.
+The attacks come amid a surge in militant violence in Khyber Pakhtunkhwa districts bordering Afghanistan, where police personnel have repeatedly been targeted in shootings, bombings and drone strikes.
 
 ## Frequently Asked Questions
 
 ### What happened in Orakzai today?
 
-A drone dropped an explosive device on the Garaj Chapri Feroz Khel police post in Lower Orakzai at around 10:15 AM, wounding a constable and two labourers, police said.
+Militants dropped an explosive device from a quadcopter drone on the Garaj Chapri Feroz Khel police post in Lower Orakzai at around 10:15 AM. Constable Nabeerullah was martyred and two labourers were wounded, police said.
 
-### Who was injured in the Orakzai drone attack?
+### What happened in Kohat today?
 
-Police named constable Nabeerullah and labourers Muhammad Ali Afridi and Muhammad Islam Afridi. They were shifted for treatment, and their condition was not immediately confirmed.
+In a separate incident, militants targeted a house with a quadcopter drone in Kohat district. A woman was critically injured and later succumbed to her injuries in hospital, police said.
 
-### Has any group claimed the Orakzai attack?
+### Has any group claimed the drone attacks?
 
-No group immediately claimed responsibility. Police said the banned TTP was suspected.
+No group immediately claimed responsibility. Police said the banned TTP was suspected in the Orakzai attack.
 
-### What did police do after the attack?
+### What did police do after the attacks?
 
-Police launched a search operation, tightened security in the area and began gathering further details of the incident.
+Police launched a search operation, tightened security in the area and began gathering further details of both incidents.
 
 ## Summary
 
-A militant drone attack on a police post in Lower Orakzai today wounded a constable and two labourers. Police suspect the banned TTP, no group has claimed the attack, and a search operation is under way while the injured receive treatment.
+A militant quadcopter drone attack on a police post in Lower Orakzai today martyred constable Nabeerullah and wounded two labourers, while a separate drone attack on a house in Kohat killed a woman. Police suspect the banned TTP in the Orakzai attack, no group has claimed responsibility, and search operations are under way.
